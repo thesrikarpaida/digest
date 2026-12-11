@@ -2,7 +2,7 @@
 title: "npm 12 Disables Install Scripts by Default to Enhance Supply Chain Security"
 date: 2026-07-09 16:49:02 +0000
 section: feed
-tags: [npm, supply-chain, security-hardening, developer-tools]
+tags: [supply-chain]
 severity: medium
 must_know: false
 sources:

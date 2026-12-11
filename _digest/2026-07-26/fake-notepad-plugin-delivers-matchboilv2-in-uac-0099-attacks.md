@@ -2,7 +2,7 @@
 title: "Fake Notepad++ Plugin Delivers MATCHBOIL.V2 in UAC-0099 Attacks"
 date: 2026-07-24 06:50:57 +0000
 section: feed
-tags: [malware, threat-actor, phishing]
+tags: [malware, threat-intel, phishing]
 severity: high
 must_know: false
 sources:

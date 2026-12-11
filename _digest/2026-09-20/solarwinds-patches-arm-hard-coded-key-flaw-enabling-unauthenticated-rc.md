@@ -2,7 +2,7 @@
 title: "SolarWinds Patches ARM Hard-Coded Key Flaw Enabling Unauthenticated RCE"
 date: 2026-09-19 09:31:17 +0000
 section: feed
-tags: [solarwinds, rce, unauthenticated, hard-coded-key]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

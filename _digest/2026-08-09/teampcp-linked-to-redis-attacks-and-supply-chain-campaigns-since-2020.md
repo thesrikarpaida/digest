@@ -2,7 +2,7 @@
 title: "TeamPCP Linked to Redis Attacks and Supply Chain Campaigns Since 2020"
 date: 2026-08-07 06:50:05 +0000
 section: feed
-tags: [threat-actor, supply-chain, redis, cybercrime]
+tags: [threat-intel, supply-chain, cybercrime]
 severity: high
 must_know: false
 sources:

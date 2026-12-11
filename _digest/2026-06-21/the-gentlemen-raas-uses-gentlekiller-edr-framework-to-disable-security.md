@@ -2,7 +2,7 @@
 title: "The Gentlemen RaaS Uses 'GentleKiller' EDR Framework to Disable Security"
 date: 2026-06-19 18:33:07 +0000
 section: feed
-tags: [ransomware, edr-evasion, threat-actor, malware]
+tags: [ransomware, red-team, threat-intel]
 severity: high
 must_know: false
 sources:

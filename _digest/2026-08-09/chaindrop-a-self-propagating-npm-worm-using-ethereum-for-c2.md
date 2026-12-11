@@ -2,7 +2,7 @@
 title: "ChainDrop: A Self-Propagating npm Worm Using Ethereum for C2"
 date: 2026-08-06 22:26:39 +0000
 section: deep-dives
-tags: [npm, supply-chain, malware, blockchain]
+tags: [supply-chain, malware, cybercrime]
 severity: high
 must_know: false
 sources:

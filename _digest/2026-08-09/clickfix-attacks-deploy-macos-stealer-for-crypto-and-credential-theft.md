@@ -2,7 +2,7 @@
 title: "ClickFix Attacks Deploy macOS Stealer for Crypto and Credential Theft"
 date: 2026-08-07 18:29:08 +0000
 section: feed
-tags: [macos, malware, cryptocurrency, infostealer]
+tags: [macos, malware, cybercrime]
 severity: high
 must_know: false
 sources:

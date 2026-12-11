@@ -2,7 +2,7 @@
 title: "Elementor WordPress Plugin CSRF Flaw Allows Admin Account Creation"
 date: 2026-09-26 09:55:22 +0000
 section: feed
-tags: [wordpress, elementor, csrf, admin-takeover]
+tags: [web]
 severity: high
 must_know: false
 sources:

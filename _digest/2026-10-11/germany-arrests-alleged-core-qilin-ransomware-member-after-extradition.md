@@ -2,7 +2,7 @@
 title: "Germany Arrests Alleged Core Qilin Ransomware Member After Extradition"
 date: 2026-10-09 15:38:56 +0000
 section: feed
-tags: [ransomware, cybercrime, arrest, qilin]
+tags: [ransomware, cybercrime, policy]
 severity: high
 must_know: false
 sources:

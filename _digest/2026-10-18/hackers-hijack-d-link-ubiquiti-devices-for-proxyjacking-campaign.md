@@ -2,7 +2,7 @@
 title: "Hackers Hijack D-Link, Ubiquiti Devices for Proxyjacking Campaign"
 date: 2026-10-15 18:20:59 +0000
 section: feed
-tags: [iot-security, proxyjacking, botnet, d-link]
+tags: [hardware, malware, network]
 severity: medium
 must_know: false
 sources:

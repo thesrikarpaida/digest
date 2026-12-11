@@ -2,7 +2,7 @@
 title: "North Carolina Ports Confirms Cyberattack Disrupting Operations"
 date: 2026-08-07 13:34:40 +0000
 section: feed
-tags: [critical-infrastructure, cyberattack, port-security, disruption]
+tags: [ics-ot]
 severity: medium
 must_know: false
 sources:

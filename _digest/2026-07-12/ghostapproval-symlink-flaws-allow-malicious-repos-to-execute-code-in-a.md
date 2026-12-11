@@ -2,7 +2,7 @@
 title: "GhostApproval Symlink Flaws Allow Malicious Repos to Execute Code in AI Coding Assistants"
 date: 2026-07-09 04:27:18 +0000
 section: feed
-tags: [ai-security, supply-chain, code-execution, ai-agents]
+tags: [ai-security, supply-chain, vulnerability]
 severity: critical
 must_know: true
 sources:

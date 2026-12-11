@@ -2,7 +2,7 @@
 title: "UAT-10147 Deploys SPECTRE: Cross-Platform Implant with Linux Rootkit and BYOVD"
 date: 2026-08-20 10:00:50 +0000
 section: deep-dives
-tags: [malware, linux, rootkit, edr-bypass]
+tags: [malware, linux, red-team]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Microsoft Accelerates Post-Quantum Cryptography Shift to 2029"
 date: 2026-07-01 10:41:36 +0000
 section: feed
-tags: [post-quantum-cryptography, microsoft, encryption]
+tags: [cybercrime, crypto]
 severity: high
 must_know: false
 sources:

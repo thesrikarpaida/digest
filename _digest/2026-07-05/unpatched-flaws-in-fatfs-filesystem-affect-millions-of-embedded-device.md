@@ -2,7 +2,7 @@
 title: "Unpatched Flaws in FatFs Filesystem Affect Millions of Embedded Devices"
 date: 2026-07-03 20:19:31 +0000
 section: feed
-tags: [embedded-devices, vulnerability, filesystem]
+tags: [vulnerability]
 severity: critical
 must_know: true
 sources:

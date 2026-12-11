@@ -2,7 +2,7 @@
 title: "Adform Script Compromised to Swap Crypto Wallet Addresses"
 date: 2026-08-01 09:03:07 +0000
 section: feed
-tags: [supply-chain, cryptocurrency, malware, adform]
+tags: [supply-chain, cybercrime, malware]
 severity: high
 must_know: false
 sources:

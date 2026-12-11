@@ -2,7 +2,7 @@
 title: "Google Project Zero Updates Disclosure Policy Due to AI-Accelerated Exploitation"
 date: 2026-11-13 08:00:00 +0000
 section: deep-dives
-tags: [ai, vulnerability-disclosure, project-zero, exploit]
+tags: [ai-security, vulnerability]
 severity: high
 must_know: false
 sources:

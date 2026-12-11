@@ -2,7 +2,7 @@
 title: "FBI Disrupts Chinese Hacking Tools Used to Breach Critical Infrastructure"
 date: 2026-10-09 06:39:29 +0000
 section: feed
-tags: [apt, china, critical-infrastructure, fbi]
+tags: [threat-intel, ics-ot, policy]
 severity: high
 must_know: false
 sources:

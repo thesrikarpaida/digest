@@ -2,7 +2,7 @@
 title: "F5 Patches Critical NGINX Open Source RCE Vulnerabilities"
 date: 2026-06-18 17:32:14 +0000
 section: feed
-tags: [nginx, rce, f5, vulnerability]
+tags: [vulnerability, network]
 severity: critical
 must_know: false
 sources:

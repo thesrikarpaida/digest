@@ -2,7 +2,7 @@
 title: "Thousands of Leaked AWS Keys Remain Active, Granting Full Account Control"
 date: 2026-08-21 15:55:15 +0000
 section: feed
-tags: [aws, cloud-security, data-breach, credentials]
+tags: [aws, cloud, data-breach]
 severity: high
 must_know: false
 sources:

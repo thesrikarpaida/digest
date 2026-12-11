@@ -2,7 +2,7 @@
 title: "Apple Patches Beats Studio Buds Flaw Allowing Eavesdropping"
 date: 2026-06-19 06:36:09 +0000
 section: feed
-tags: [apple, beats-studio-buds, vulnerability, eavesdropping]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

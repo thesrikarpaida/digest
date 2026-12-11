@@ -2,7 +2,7 @@
 title: "HPE Patches Maximum-Severity Hard-Coded Credentials Flaw in Networking Central"
 date: 2026-12-02 14:57:04 +0000
 section: feed
-tags: [hpe, hardcoded-credentials, vulnerability, rce]
+tags: [identity, vulnerability]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "84 Flaws Disclosed in 4G and 5G Core Networks, Including Session Hijacking"
 date: 2026-07-31 11:55:00 +0000
 section: feed
-tags: [5g, 4g, vulnerability, telecom]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

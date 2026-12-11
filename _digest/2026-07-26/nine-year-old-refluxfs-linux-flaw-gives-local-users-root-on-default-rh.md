@@ -2,7 +2,7 @@
 title: "Nine-Year-Old RefluXFS Linux Flaw Gives Local Users Root on Default RHEL Installs"
 date: 2026-07-23 08:04:35 +0000
 section: feed
-tags: [linux, privilege-escalation, cve, exploit]
+tags: [linux, vulnerability]
 severity: critical
 must_know: false
 sources:

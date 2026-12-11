@@ -2,7 +2,7 @@
 title: "Polymarket Loses $3 Million in Supply-Chain Attack"
 date: 2026-06-26 18:04:12 +0000
 section: feed
-tags: [breach, supply-chain, web-security, cryptocurrency]
+tags: [data-breach, supply-chain, web]
 severity: high
 must_know: false
 sources:

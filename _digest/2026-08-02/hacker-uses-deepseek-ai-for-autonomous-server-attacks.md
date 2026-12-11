@@ -2,7 +2,7 @@
 title: "Hacker Uses DeepSeek AI for Autonomous Server Attacks"
 date: 2026-07-31 17:35:35 +0000
 section: feed
-tags: [ai, autonomous-attack, threat-actor, deepseek]
+tags: [ai-security, threat-intel]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "LiteLLM Master Key Leak Leads to Supply Chain Attack and Info-Stealer Distribution"
 date: 2026-10-24 11:03:33 +0000
 section: feed
-tags: [supply-chain, github, credential-theft, ai-agents]
+tags: [supply-chain, identity, agents]
 severity: critical
 must_know: true
 sources:

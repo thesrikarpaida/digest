@@ -2,7 +2,7 @@
 title: "Default Azure Automation Setting Enables Cross-Tenant Identity Takeover"
 date: 2026-07-24 12:48:16 +0000
 section: feed
-tags: [azure, cloud-security, vulnerability]
+tags: [cloud, vulnerability]
 severity: high
 must_know: false
 sources:

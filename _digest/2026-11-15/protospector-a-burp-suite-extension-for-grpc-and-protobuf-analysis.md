@@ -2,7 +2,7 @@
 title: "ProtoSpector: A Burp Suite Extension for gRPC and Protobuf Analysis"
 date: 2026-11-11 23:00:00 +0000
 section: deep-dives
-tags: [burp-suite, grpc, protobuf, tooling]
+tags: [tooling]
 severity: medium
 must_know: false
 sources:

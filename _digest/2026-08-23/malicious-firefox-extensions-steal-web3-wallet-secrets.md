@@ -2,7 +2,7 @@
 title: "Malicious Firefox Extensions Steal Web3 Wallet Secrets"
 date: 2026-08-20 08:42:03 +0000
 section: feed
-tags: [cryptocurrency, malware, browser-extension, web3]
+tags: [cybercrime, malware, web]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "APT28-Linked HOOKEDGE Backdoor Targets European Governments and Diplomats"
 date: 2026-08-28 08:20:59 +0000
 section: feed
-tags: [apt, nation-state, malware, espionage]
+tags: [threat-intel, malware]
 severity: high
 must_know: false
 sources:

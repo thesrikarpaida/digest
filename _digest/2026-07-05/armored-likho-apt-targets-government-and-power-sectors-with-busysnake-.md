@@ -2,7 +2,7 @@
 title: "Armored Likho APT Targets Government and Power Sectors with BusySnake Stealer"
 date: 2026-07-03 13:36:33 +0000
 section: feed
-tags: [apt, cyber-espionage, malware]
+tags: [threat-intel, malware]
 severity: high
 must_know: false
 sources:

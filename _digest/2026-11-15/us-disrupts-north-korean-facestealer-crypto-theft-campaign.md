@@ -2,7 +2,7 @@
 title: "US Disrupts North Korean 'FaceStealer' Crypto Theft Campaign"
 date: 2026-11-14 15:15:49 +0000
 section: feed
-tags: [north-korea, crypto-theft, social-engineering, fbi]
+tags: [threat-intel, cybercrime, phishing]
 severity: high
 must_know: false
 sources:

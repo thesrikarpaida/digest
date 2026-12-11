@@ -2,7 +2,7 @@
 title: "Critical LXD and MicroCloud Flaw Allows Impersonation of Trusted Clients"
 date: 2026-11-01 08:51:31 +0000
 section: feed
-tags: [lxd, microcloud, vulnerability, impersonation]
+tags: [cloud, vulnerability]
 severity: critical
 must_know: true
 sources:

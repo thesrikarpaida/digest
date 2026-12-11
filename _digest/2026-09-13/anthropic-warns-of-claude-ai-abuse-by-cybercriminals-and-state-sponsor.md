@@ -2,7 +2,7 @@
 title: "Anthropic Warns of Claude AI Abuse by Cybercriminals and State-Sponsored Hackers"
 date: 2026-09-11 14:29:47 +0000
 section: feed
-tags: [ai, threat-actor, malware, espionage]
+tags: [ai-security, threat-intel, malware]
 severity: high
 must_know: false
 sources:

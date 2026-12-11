@@ -2,7 +2,7 @@
 title: "Laser Attack Resets Tangem Wallet Passwords on Unpatchable Cards"
 date: 2026-07-10 14:51:49 +0000
 section: deep-dives
-tags: [cryptocurrency, hardware-security, physical-attack, vulnerability]
+tags: [cybercrime, hardware, vulnerability]
 severity: high
 must_know: false
 sources:

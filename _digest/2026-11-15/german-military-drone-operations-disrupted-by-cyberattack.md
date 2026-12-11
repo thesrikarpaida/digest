@@ -2,7 +2,7 @@
 title: "German Military Drone Operations Disrupted by Cyberattack"
 date: 2026-11-13 17:31:56 +0000
 section: feed
-tags: [defense, cyberattack, drones, critical-infrastructure]
+tags: [ics-ot]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Malicious .git Configs Can Lead to Code Execution in AI Coding Agents"
 date: 2026-09-02 14:06:59 +0000
 section: feed
-tags: [ai-security, supply-chain, code-execution, git]
+tags: [ai-security, supply-chain, vulnerability]
 severity: high
 must_know: false
 sources:

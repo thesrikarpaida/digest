@@ -2,7 +2,7 @@
 title: "Lunex Infostealer Targets European Hospitality with Obfuscated JScript Stagers"
 date: 2026-12-03 14:13:09 +0000
 section: feed
-tags: [infostealer, malware, hospitality, phishing]
+tags: [malware, phishing]
 severity: medium
 must_know: false
 sources:

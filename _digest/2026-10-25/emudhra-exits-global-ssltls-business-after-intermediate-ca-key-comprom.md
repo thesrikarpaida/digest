@@ -2,7 +2,7 @@
 title: "eMudhra Exits Global SSL/TLS Business After Intermediate CA Key Compromise"
 date: 2026-10-22 18:12:43 +0000
 section: feed
-tags: [certificate-authority, ssltls, cryptography]
+tags: [crypto]
 severity: critical
 must_know: true
 sources:

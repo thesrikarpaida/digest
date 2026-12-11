@@ -2,7 +2,7 @@
 title: "FBI Disrupts Massive Chinese AI-Powered Phishing Service 'Outsider Enterprise'"
 date: 2026-06-14 14:36:23 +0000
 section: feed
-tags: [phishing, ai-abuse, law-enforcement, cybercrime]
+tags: [phishing, ai-security, policy]
 severity: high
 must_know: false
 sources:

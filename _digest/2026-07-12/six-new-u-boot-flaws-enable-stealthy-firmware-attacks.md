@@ -2,7 +2,7 @@
 title: "Six New U-Boot Flaws Enable Stealthy Firmware Attacks"
 date: 2026-07-10 15:57:14 +0000
 section: feed
-tags: [firmware, vulnerability, bootloader, code-execution]
+tags: [hardware, vulnerability, malware]
 severity: critical
 must_know: false
 sources:

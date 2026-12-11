@@ -2,7 +2,7 @@
 title: "Microsoft's November Patch Tuesday Addresses 1,259 Vulnerabilities, Including Outlook NTLMv2 Hash Leak"
 date: 2026-11-11 08:17:53 +0000
 section: feed
-tags: [microsoft, patch-tuesday, vulnerability, outlook]
+tags: [vulnerability, windows]
 severity: critical
 must_know: true
 sources:

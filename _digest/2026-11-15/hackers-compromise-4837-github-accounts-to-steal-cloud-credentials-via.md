@@ -2,7 +2,7 @@
 title: "Hackers Compromise 4,837 GitHub Accounts to Steal Cloud Credentials via CI"
 date: 2026-11-12 06:42:47 +0000
 section: feed
-tags: [github, supply-chain, credential-theft, cicd]
+tags: [supply-chain, identity]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "UNC6671 Vishing Attacks Target Personal Phones for SaaS Data Theft"
 date: 2026-08-07 18:16:13 +0000
 section: feed
-tags: [vishing, social-engineering, data-exfiltration, threat-actor]
+tags: [phishing, data-breach, threat-intel]
 severity: high
 must_know: false
 sources:

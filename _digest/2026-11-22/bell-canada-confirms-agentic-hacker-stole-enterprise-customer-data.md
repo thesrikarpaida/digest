@@ -2,7 +2,7 @@
 title: "Bell Canada Confirms 'Agentic' Hacker Stole Enterprise Customer Data"
 date: 2026-11-20 18:51:43 +0000
 section: feed
-tags: [bell-canada, breach, telecom, ai]
+tags: [data-breach, ai-security]
 severity: high
 must_know: false
 sources:

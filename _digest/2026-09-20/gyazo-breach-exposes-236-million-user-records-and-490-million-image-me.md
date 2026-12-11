@@ -2,7 +2,7 @@
 title: "Gyazo Breach Exposes 23.6 Million User Records and 490 Million Image Metadata Records"
 date: 2026-09-17 07:30:01 +0000
 section: feed
-tags: [data-breach, gyazo, user-data, vulnerability]
+tags: [data-breach, vulnerability]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Cloudflare Fixes Cross-Tenant Data Exposure in Containers"
 date: 2026-09-25 04:49:22 +0000
 section: feed
-tags: [cloudflare, cloud-security, data-exposure, vulnerability]
+tags: [cloud, data-breach, vulnerability]
 severity: high
 must_know: false
 sources:

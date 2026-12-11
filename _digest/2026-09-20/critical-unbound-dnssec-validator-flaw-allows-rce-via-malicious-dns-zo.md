@@ -2,7 +2,7 @@
 title: "Critical Unbound DNSSEC Validator Flaw Allows RCE via Malicious DNS Zone"
 date: 2026-09-17 12:30:00 +0000
 section: feed
-tags: [unbound, dnssec, rce, heap-overflow]
+tags: [network, vulnerability]
 severity: critical
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Microsoft Details CryptoBandits Clipper Campaign Using USB LNK Worm and Tor C2"
 date: 2026-06-18 14:30:42 +0000
 section: feed
-tags: [malware, crypto-clipper, usb-worm, tor]
+tags: [malware, cybercrime, privacy]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Candiru Spyware Delivered via Zero-Click Targeted Ads"
 date: 2026-10-16 17:20:03 +0000
 section: feed
-tags: [spyware, zero-click, candiru, ad-tech]
+tags: [malware]
 severity: critical
 must_know: true
 sources:

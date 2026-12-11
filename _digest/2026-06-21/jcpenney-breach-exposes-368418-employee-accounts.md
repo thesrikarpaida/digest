@@ -2,7 +2,7 @@
 title: "JCPenney Breach Exposes 368,418 Employee Accounts"
 date: 2026-06-20 03:02:45 +0000
 section: feed
-tags: [data-breach, jcpenney, shinyhunters, employee-data]
+tags: [data-breach, cybercrime]
 severity: high
 must_know: false
 sources:

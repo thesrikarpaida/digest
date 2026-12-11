@@ -2,7 +2,7 @@
 title: "Ernst & Young Discloses Data Breach from Third-Party Support System Hack"
 date: 2026-07-17 14:55:28 +0000
 section: feed
-tags: [breach, supply-chain, third-party, ey]
+tags: [data-breach, supply-chain]
 severity: medium
 must_know: false
 sources:

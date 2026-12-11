@@ -2,7 +2,7 @@
 title: "SplitVPN Data Breach Exposes 865,336 Accounts"
 date: 2026-08-01 05:29:26 +0000
 section: feed
-tags: [data-breach, vpn, privacy, exposed-data]
+tags: [data-breach, network, privacy]
 severity: high
 must_know: false
 sources:

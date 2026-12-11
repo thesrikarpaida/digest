@@ -2,7 +2,7 @@
 title: "HollowFrame Loader Deploys Matryoshka Backdoor in Spear-Phishing Attacks"
 date: 2026-07-31 16:39:31 +0000
 section: feed
-tags: [malware, spear-phishing, backdoor, threat-actor]
+tags: [malware, phishing, threat-intel]
 severity: high
 must_know: false
 sources:

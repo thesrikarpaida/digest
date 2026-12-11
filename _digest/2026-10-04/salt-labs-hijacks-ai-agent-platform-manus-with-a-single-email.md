@@ -2,7 +2,7 @@
 title: "Salt Labs Hijacks AI Agent Platform Manus with a Single Email"
 date: 2026-10-01 12:00:00 +0000
 section: feed
-tags: [ai, vulnerability, agentic-ai, exploit]
+tags: [ai-security, vulnerability, agents]
 severity: critical
 must_know: false
 sources:

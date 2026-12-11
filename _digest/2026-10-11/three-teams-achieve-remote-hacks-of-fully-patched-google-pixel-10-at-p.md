@@ -2,7 +2,7 @@
 title: "Three Teams Achieve Remote Hacks of Fully Patched Google Pixel 10 at Pwn2Own"
 date: 2026-10-09 08:26:17 +0000
 section: feed
-tags: [zero-day, pwn2own, mobile-security, google-pixel]
+tags: [zero-day, mobile]
 severity: high
 must_know: false
 sources:

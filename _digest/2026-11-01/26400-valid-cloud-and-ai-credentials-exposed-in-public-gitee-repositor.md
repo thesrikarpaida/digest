@@ -2,7 +2,7 @@
 title: "26,400 Valid Cloud and AI Credentials Exposed in Public Gitee Repositories"
 date: 2026-10-29 11:33:15 +0000
 section: feed
-tags: [credentials, gitee, cloud-security, ai-security]
+tags: [identity, cloud, ai-security]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "McKesson Discloses Breach Following ShinyHunters Data Theft Claims"
 date: 2026-08-28 22:40:17 +0000
 section: feed
-tags: [data-breach, healthcare, extortion, shinyhunters]
+tags: [data-breach, ransomware, cybercrime]
 severity: critical
 must_know: true
 sources:

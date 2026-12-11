@@ -2,7 +2,7 @@
 title: "Chaos Ransomware Uses msaRAT to Route C2 Traffic Through Headless Browsers"
 date: 2026-07-23 13:11:09 +0000
 section: feed
-tags: [ransomware, malware, c2, threat-actor]
+tags: [ransomware, malware, red-team]
 severity: high
 must_know: false
 sources:

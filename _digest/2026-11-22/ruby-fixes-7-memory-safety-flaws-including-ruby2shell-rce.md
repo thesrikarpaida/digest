@@ -2,7 +2,7 @@
 title: "Ruby Fixes 7 Memory Safety Flaws, Including 'Ruby2Shell' RCE"
 date: 2026-11-19 08:42:11 +0000
 section: feed
-tags: [ruby, rce, memory-safety, vulnerability]
+tags: [vulnerability]
 severity: critical
 must_know: false
 sources:

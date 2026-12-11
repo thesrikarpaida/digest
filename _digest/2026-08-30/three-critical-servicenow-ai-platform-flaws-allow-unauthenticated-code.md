@@ -2,7 +2,7 @@
 title: "Three Critical ServiceNow AI Platform Flaws Allow Unauthenticated Code and SQL Execution"
 date: 2026-08-28 11:20:32 +0000
 section: feed
-tags: [cve, rce, sql-injection, servicenow]
+tags: [vulnerability, web]
 severity: critical
 must_know: false
 sources:

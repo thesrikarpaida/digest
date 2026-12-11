@@ -2,7 +2,7 @@
 title: "Attackers Weaponize GitHub Actions Runners to Target cPanel and WHM Servers"
 date: 2026-07-23 11:28:54 +0000
 section: feed
-tags: [supply-chain, github, cpanel, threat-actor]
+tags: [supply-chain, threat-intel]
 severity: high
 must_know: false
 sources:

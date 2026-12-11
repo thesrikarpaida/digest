@@ -2,7 +2,7 @@
 title: "Thomson Reuters Court Software Breach Exposed SSNs and Sealed Data"
 date: 2026-09-03 14:39:05 +0000
 section: feed
-tags: [data-breach, thomson-reuters, ssn, legal-data]
+tags: [data-breach]
 severity: high
 must_know: false
 sources:

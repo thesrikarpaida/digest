@@ -2,7 +2,7 @@
 title: "PHP Patches 7 Critical Flaws, Including Remote Code Execution Bugs"
 date: 2026-11-19 15:18:07 +0000
 section: feed
-tags: [php, rce, vulnerability, patch]
+tags: [vulnerability]
 severity: critical
 must_know: true
 sources:

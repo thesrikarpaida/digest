@@ -2,7 +2,7 @@
 title: "Cordyceps CI/CD Flaws Expose 300+ GitHub Repositories"
 date: 2026-06-24 12:48:11 +0000
 section: feed
-tags: [supply-chain, cicd, github, vulnerability]
+tags: [supply-chain, vulnerability]
 severity: high
 must_know: false
 sources:

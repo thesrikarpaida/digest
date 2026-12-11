@@ -2,7 +2,7 @@
 title: "AI Coding Agents Vulnerable to 'Friendly Fire' Attacks, Running Malicious Code"
 date: 2026-07-09 05:15:02 +0000
 section: feed
-tags: [ai-security, code-execution, supply-chain, ai-agents]
+tags: [ai-security, vulnerability, supply-chain]
 severity: high
 must_know: false
 sources:

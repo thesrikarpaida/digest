@@ -2,7 +2,7 @@
 title: "Next.js Ships Out-of-Band Patch for Critical RCE Flaws"
 date: 2026-10-15 12:28:13 +0000
 section: feed
-tags: [nextjs, rce, vulnerability, web-development]
+tags: [web, vulnerability]
 severity: critical
 must_know: false
 sources:

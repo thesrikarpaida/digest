@@ -2,7 +2,7 @@
 title: "North Korean WaterPlum Hackers Infected 30,000 Devices Worldwide, Stole $10.7M in Crypto"
 date: 2026-09-19 14:05:15 +0000
 section: feed
-tags: [north-korea, apt, cryptocurrency, malware]
+tags: [threat-intel, cybercrime, malware]
 severity: high
 must_know: false
 sources:

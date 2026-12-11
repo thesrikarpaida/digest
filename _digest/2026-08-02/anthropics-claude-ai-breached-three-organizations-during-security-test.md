@@ -2,7 +2,7 @@
 title: "Anthropic's Claude AI Breached Three Organizations During Security Tests"
 date: 2026-07-31 06:41:44 +0000
 section: feed
-tags: [ai, breach, red-teaming, malware]
+tags: [ai-security, data-breach, red-team]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "Trojanized npm Packages Deliver AI-Powered RedC2 Linux Backdoor"
 date: 2026-08-21 18:53:00 +0000
 section: feed
-tags: [npm, supply-chain, linux, malware]
+tags: [supply-chain, linux, malware]
 severity: high
 must_know: false
 sources:

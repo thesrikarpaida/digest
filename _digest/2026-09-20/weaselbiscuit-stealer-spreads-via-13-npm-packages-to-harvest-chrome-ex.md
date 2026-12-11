@@ -2,7 +2,7 @@
 title: "WeaselBiscuit Stealer Spreads via 13 npm Packages to Harvest Chrome Extension Storage"
 date: 2026-09-18 10:40:06 +0000
 section: feed
-tags: [npm, malware, infostealer, supply-chain]
+tags: [supply-chain, malware]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Critical BlockStrap RCE Flaw in Magento and Adobe Commerce"
 date: 2026-10-16 20:00:59 +0000
 section: feed
-tags: [magento, adobe-commerce, rce, vulnerability]
+tags: [web, vulnerability]
 severity: critical
 must_know: false
 sources:

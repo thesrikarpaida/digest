@@ -2,7 +2,7 @@
 title: "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Consent"
 date: 2026-11-15 11:27:31 +0000
 section: feed
-tags: [meta, privacy, gdpr, android]
+tags: [privacy, mobile]
 severity: medium
 must_know: false
 sources:

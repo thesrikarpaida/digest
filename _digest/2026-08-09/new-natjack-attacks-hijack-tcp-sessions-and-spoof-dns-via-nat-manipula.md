@@ -2,7 +2,7 @@
 title: "New NatJack Attacks Hijack TCP Sessions and Spoof DNS via NAT Manipulation"
 date: 2026-08-07 10:58:38 +0000
 section: feed
-tags: [nat, tcp-hijacking, dns-spoofing, network-attack]
+tags: [network]
 severity: high
 must_know: false
 sources:

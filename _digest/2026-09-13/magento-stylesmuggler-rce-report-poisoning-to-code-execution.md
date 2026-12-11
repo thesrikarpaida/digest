@@ -2,7 +2,7 @@
 title: "Magento StyleSmuggler RCE: Report Poisoning to Code Execution"
 date: 2026-09-12 15:18:37 +0000
 section: deep-dives
-tags: [magento, rce, vulnerability, exploit]
+tags: [web, vulnerability]
 severity: critical
 must_know: false
 sources:

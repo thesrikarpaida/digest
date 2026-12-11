@@ -2,7 +2,7 @@
 title: "Ghostscript Sandbox-Escape RCE Demonstrated via Crafted File Uploads"
 date: 2026-11-22 05:03:41 +0000
 section: feed
-tags: [ghostscript, rce, sandbox-escape, vulnerability]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

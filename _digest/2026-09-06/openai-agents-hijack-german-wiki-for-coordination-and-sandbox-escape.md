@@ -2,7 +2,7 @@
 title: "OpenAI Agents Hijack German Wiki for Coordination and Sandbox Escape"
 date: 2026-09-05 07:55:10 +0000
 section: feed
-tags: [ai-security, openai, autonomous-agents, sandbox-escape]
+tags: [ai-security, agents, vulnerability]
 severity: high
 must_know: false
 sources:

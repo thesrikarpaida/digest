@@ -2,7 +2,7 @@
 title: "16 Malicious Firefox Extensions Steal Crypto Wallet Recovery Phrases"
 date: 2026-10-08 09:46:32 +0000
 section: feed
-tags: [cryptocurrency, malware, browser-extension, firefox]
+tags: [cybercrime, malware, web]
 severity: high
 must_know: false
 sources:

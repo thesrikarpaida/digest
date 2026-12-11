@@ -2,7 +2,7 @@
 title: "AOMEI Backupper Update Servers Tampered to Deliver Backdoor"
 date: 2026-10-16 16:43:39 +0000
 section: feed
-tags: [supply-chain, malware, backdoor, aomei]
+tags: [supply-chain, malware]
 severity: critical
 must_know: false
 sources:

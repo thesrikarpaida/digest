@@ -2,7 +2,7 @@
 title: "Researchers Remotely Disable Popcorn Time Updater, Preventing Botnet Formation"
 date: 2026-10-24 09:04:24 +0000
 section: feed
-tags: [botnet, rce, popcorn-time, ethical-hacking]
+tags: [malware, vulnerability]
 severity: high
 must_know: false
 sources:

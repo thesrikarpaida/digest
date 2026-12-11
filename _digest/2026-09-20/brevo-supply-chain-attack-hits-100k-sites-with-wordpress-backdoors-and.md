@@ -2,7 +2,7 @@
 title: "Brevo Supply Chain Attack Hits 100k+ Sites with WordPress Backdoors and Clickfix Malware"
 date: 2026-09-16 00:00:00 +0000
 section: feed
-tags: [supply-chain, wordpress, malware, brevo]
+tags: [supply-chain, web, malware]
 severity: high
 must_know: false
 sources:

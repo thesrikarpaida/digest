@@ -2,7 +2,7 @@
 title: "UK Government Plans Ban on Ransomware Payments for Critical Infrastructure and Hospitals"
 date: 2026-12-04 07:08:57 +0000
 section: feed
-tags: [ransomware, policy, uk, incident-response]
+tags: [ransomware, policy, dfir]
 severity: medium
 must_know: false
 sources:

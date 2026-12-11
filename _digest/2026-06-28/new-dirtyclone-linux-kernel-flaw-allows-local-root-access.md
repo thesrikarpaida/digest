@@ -2,7 +2,7 @@
 title: "New 'DirtyClone' Linux Kernel Flaw Allows Local Root Access"
 date: 2026-06-26 11:51:35 +0000
 section: feed
-tags: [cve, linux, privilege-escalation, exploit]
+tags: [vulnerability, linux]
 severity: critical
 must_know: false
 sources:

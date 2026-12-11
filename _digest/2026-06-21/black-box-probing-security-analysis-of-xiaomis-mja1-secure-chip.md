@@ -2,7 +2,7 @@
 title: "Black Box Probing: Security Analysis of Xiaomi's MJA1 Secure Chip"
 date: 2026-06-17 22:00:00 +0000
 section: deep-dives
-tags: [hardware-security, reverse-engineering, xiaomi, secure-chip]
+tags: [hardware, reverse-engineering]
 severity: medium
 must_know: false
 sources:

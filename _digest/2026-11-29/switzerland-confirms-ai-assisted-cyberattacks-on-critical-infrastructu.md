@@ -2,7 +2,7 @@
 title: "Switzerland Confirms AI-Assisted Cyberattacks on Critical Infrastructure"
 date: 2026-11-27 06:04:20 +0000
 section: feed
-tags: [ai-attacks, critical-infrastructure, nation-state, espionage]
+tags: [ai-security, ics-ot, threat-intel]
 severity: high
 must_know: false
 sources:

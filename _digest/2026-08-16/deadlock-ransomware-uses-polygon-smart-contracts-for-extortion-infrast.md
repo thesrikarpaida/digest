@@ -2,7 +2,7 @@
 title: "DeadLock Ransomware Uses Polygon Smart Contracts for Extortion Infrastructure"
 date: 2026-08-11 16:35:27 +0000
 section: feed
-tags: [ransomware, blockchain, polygon, extortion]
+tags: [ransomware, cybercrime]
 severity: high
 must_know: false
 sources:

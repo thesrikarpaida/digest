@@ -2,7 +2,7 @@
 title: "Telegram Android Flaw Allowed Code Execution via Voice Calls"
 date: 2026-10-29 11:39:18 +0000
 section: feed
-tags: [telegram, android, rce, vulnerability]
+tags: [mobile, vulnerability]
 severity: high
 must_know: false
 sources:

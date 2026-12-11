@@ -2,7 +2,7 @@
 title: "Compromised jscrambler npm Package Drops Rust Infostealer"
 date: 2026-07-11 17:59:26 +0000
 section: feed
-tags: [supply-chain, malware, npm, infostealer]
+tags: [supply-chain, malware]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "Microsoft Warns of Surge in ACR Stealer Attacks"
 date: 2026-07-18 14:17:19 +0000
 section: feed
-tags: [malware, infostealer, microsoft, threat-actor]
+tags: [malware, threat-intel]
 severity: high
 must_know: false
 sources:

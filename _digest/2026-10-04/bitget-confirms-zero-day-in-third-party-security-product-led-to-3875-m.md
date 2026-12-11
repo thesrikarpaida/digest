@@ -2,7 +2,7 @@
 title: "Bitget Confirms Zero-Day in Third-Party Security Product Led to $387.5 Million Crypto Theft"
 date: 2026-10-01 05:21:10 +0000
 section: feed
-tags: [zero-day, cryptocurrency, breach, supply-chain]
+tags: [zero-day, cybercrime, data-breach]
 severity: critical
 must_know: false
 sources:

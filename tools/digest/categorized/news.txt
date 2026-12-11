@@ -1,0 +1,63 @@
+# news.txt: 42 feeds
+# What happened: news outlets, newsletters, advisories and threat intel on
+# current campaigns and incidents. Read by the NEWS stream (the home feed,
+# Deep Dives and Top Picks) together with other.txt.
+#
+# Within each section, feeds that are also in feeds-core.txt come first,
+# under a CORE comment.
+
+# ==== Security news outlets and newsletters (13) =======================
+# CORE
+https://krebsonsecurity.com/feed/
+https://www.bleepingcomputer.com/feed/
+https://feeds.feedburner.com/TheHackersNews
+https://www.darkreading.com/rss.xml
+https://doublepulsar.com/feed
+# EXTENDED
+https://awssecuritydigest.com/feed.xml
+https://blog.exploits.club/rss/
+https://dayzerosec.com/feed.xml
+https://dispatch.redteams.fyi/rss/
+https://feeds.feedburner.com/HaveIBeenPwnedLatestBreaches
+https://portswigger.net/daily-swig/rss
+https://restoreprivacy.com/feed/
+https://rss.beehiiv.com/feeds/gQxaV1KHkQ.xml
+
+# ==== Advisories and security bulletins (7) ===========================
+# CORE
+https://msrc.microsoft.com/blog/feed
+https://www.cisa.gov/blog.xml
+# EXTENDED
+https://advisory.splunk.com/feed.xml
+https://blog.qualys.com/feed
+https://claroty.com/team82/disclosure-dashboard/feed/atom
+https://msrc.microsoft.com/feed
+https://talosintelligence.com/vulnerability_reports/feed
+
+# ==== Threat intel and incident reporting (19) =========================
+# CORE
+https://blog.talosintelligence.com/rss/
+https://unit42.paloaltonetworks.com/feed/
+https://securelist.com/feed/
+https://www.sentinelone.com/feed/
+https://www.wiz.io/feed/rss.xml
+https://thedfirreport.com/feed/
+https://redcanary.com/feed/
+https://www.aquasec.com/feed/
+https://securitylabs.datadoghq.com/rss/feed.xml
+https://decoded.avast.io/feed/
+# EXTENDED
+https://censys.com/feed/
+https://citizenlab.ca/feed/
+https://cofense.com/feed
+https://harfanglab.io/feed/
+https://marcoramilli.com/feed/
+https://permiso.io/blog/rss.xml
+https://sansec.io/atom.xml
+https://www.kandji.io/blog/rss.xml
+https://www.sygnia.co/feed/
+
+# ==== From my bookmarks: news outlets and vendor research (3) =========
+https://www.securityweek.com/feed/
+https://securityaffairs.com/feed
+https://www.sophos.com/en-us/blog/feed  # Sophos X-Ops research plus product posts; news.sophos.com moved here

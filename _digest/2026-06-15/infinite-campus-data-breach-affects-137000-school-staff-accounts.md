@@ -2,7 +2,7 @@
 title: "Infinite Campus Data Breach Affects 137,000 School Staff Accounts"
 date: 2026-06-15 12:38:55 +0000
 section: feed
-tags: [data-breach, shinyhunters, education-sector, salesforce]
+tags: [data-breach, cybercrime, vulnerability]
 severity: high
 must_know: false
 sources:

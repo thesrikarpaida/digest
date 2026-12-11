@@ -2,7 +2,7 @@
 title: "Two CVSS 9.0 Linux KSMBD RCE Flaws Publicly Disclosed Without Kernel Fixes"
 date: 2026-10-22 17:01:53 +0000
 section: feed
-tags: [linux, rce, ksmbd, zero-day]
+tags: [linux, vulnerability, zero-day]
 severity: critical
 must_know: false
 sources:

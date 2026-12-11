@@ -2,7 +2,7 @@
 title: "CISA Warns of Cyberattacks Disrupting U.S. Water Utilities"
 date: 2026-07-31 16:49:49 +0000
 section: feed
-tags: [critical-infrastructure, ics, ot-security, cisa]
+tags: [ics-ot, policy]
 severity: critical
 must_know: true
 sources:

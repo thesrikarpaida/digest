@@ -2,7 +2,7 @@
 title: "Twin Path Traversal CVEs in Kubernetes Storage CSI Drivers"
 date: 2026-07-23 13:00:50 +0000
 section: feed
-tags: [kubernetes, cve, cloud-security, vulnerability]
+tags: [cloud, vulnerability]
 severity: high
 must_know: false
 sources:

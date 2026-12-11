@@ -2,7 +2,7 @@
 title: "Google Details Turla's New STOCKSTAY Backdoor in Ukraine Espionage"
 date: 2026-06-26 07:15:46 +0000
 section: feed
-tags: [apt, malware, russia, espionage]
+tags: [threat-intel, malware]
 severity: high
 must_know: false
 sources:

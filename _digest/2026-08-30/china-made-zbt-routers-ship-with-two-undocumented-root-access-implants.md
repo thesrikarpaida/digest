@@ -2,7 +2,7 @@
 title: "China-Made ZBT Routers Ship with Two Undocumented Root Access Implants"
 date: 2026-08-28 10:58:29 +0000
 section: feed
-tags: [backdoor, router, supply-chain, cve]
+tags: [malware, network, supply-chain]
 severity: critical
 must_know: false
 sources:

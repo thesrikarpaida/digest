@@ -2,7 +2,7 @@
 title: "OpenAI's GPT-6 Cyber AI Discovers 81 Firefox and 948 Linux Kernel Vulnerabilities"
 date: 2026-11-06 20:24:19 +0000
 section: feed
-tags: [ai, vulnerability-discovery, exploit-generation, linux]
+tags: [ai-security, vulnerability, linux]
 severity: critical
 must_know: true
 sources:

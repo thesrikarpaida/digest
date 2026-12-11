@@ -2,7 +2,7 @@
 title: "BIND 9 Update Fixes 14 Flaws, Including Unauthenticated DoH Crash"
 date: 2026-09-17 08:00:29 +0000
 section: feed
-tags: [bind9, dns, dos, vulnerability]
+tags: [network, vulnerability]
 severity: high
 must_know: false
 sources:

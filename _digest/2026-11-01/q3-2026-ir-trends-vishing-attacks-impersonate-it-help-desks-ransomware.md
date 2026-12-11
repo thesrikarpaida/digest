@@ -2,7 +2,7 @@
 title: "Q3 2026 IR Trends: Vishing Attacks Impersonate IT Help Desks, Ransomware Increases"
 date: 2026-10-29 14:00:00 +0000
 section: feed
-tags: [ir-trends, phishing, ransomware, vishing]
+tags: [phishing, ransomware]
 severity: medium
 must_know: false
 sources:

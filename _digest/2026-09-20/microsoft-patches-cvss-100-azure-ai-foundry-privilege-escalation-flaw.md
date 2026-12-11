@@ -2,7 +2,7 @@
 title: "Microsoft Patches CVSS 10.0 Azure AI Foundry Privilege Escalation Flaw"
 date: 2026-09-18 12:47:04 +0000
 section: feed
-tags: [microsoft, azure, privilege-escalation, ai]
+tags: [cloud, vulnerability, ai-security]
 severity: critical
 must_know: true
 sources:

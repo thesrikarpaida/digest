@@ -2,7 +2,7 @@
 title: "NSA and AI Labs Urge Immediate Transition to Post-Quantum Cryptography"
 date: 2026-12-03 07:03:36 +0000
 section: deep-dives
-tags: [post-quantum, crypto, nsa, ai-research]
+tags: [crypto, ai-security]
 severity: critical
 must_know: true
 sources:

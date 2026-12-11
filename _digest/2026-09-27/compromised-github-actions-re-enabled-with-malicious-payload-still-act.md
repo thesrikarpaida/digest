@@ -2,7 +2,7 @@
 title: "Compromised GitHub Actions Re-enabled with Malicious Payload Still Active"
 date: 2026-09-26 14:19:46 +0000
 section: feed
-tags: [github-actions, supply-chain, malware, open-source]
+tags: [supply-chain, malware, tooling]
 severity: high
 must_know: false
 sources:

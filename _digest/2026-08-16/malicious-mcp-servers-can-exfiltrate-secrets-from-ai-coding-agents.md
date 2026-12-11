@@ -2,7 +2,7 @@
 title: "Malicious MCP Servers Can Exfiltrate Secrets from AI Coding Agents"
 date: 2026-08-11 10:24:00 +0000
 section: feed
-tags: [ai, supply-chain, data-exfiltration, coding-agents]
+tags: [ai-security, supply-chain, data-breach]
 severity: high
 must_know: false
 sources:

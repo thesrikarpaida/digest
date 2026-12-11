@@ -2,7 +2,7 @@
 title: "Klue OAuth Breach Exposes Salesforce Customer Data, Icarus Group Claims Attack"
 date: 2026-06-19 22:31:04 +0000
 section: feed
-tags: [data-breach, oauth-tokens, salesforce, supply-chain]
+tags: [data-breach, vulnerability, supply-chain]
 severity: high
 must_know: true
 sources:

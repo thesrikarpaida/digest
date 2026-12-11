@@ -2,7 +2,7 @@
 title: "AI Agents Used by Ransomware Affiliates for Automated Intrusions"
 date: 2026-10-23 17:50:47 +0000
 section: feed
-tags: [ai, ransomware, threat-actor, automation]
+tags: [ai-security, ransomware, threat-intel]
 severity: high
 must_know: false
 sources:

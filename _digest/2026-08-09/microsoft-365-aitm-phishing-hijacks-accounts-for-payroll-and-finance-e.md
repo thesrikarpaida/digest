@@ -2,7 +2,7 @@
 title: "Microsoft 365 AitM Phishing Hijacks Accounts for Payroll and Finance Emails"
 date: 2026-08-07 10:38:27 +0000
 section: feed
-tags: [phishing, aitm, microsoft-365, credential-theft]
+tags: [phishing, identity]
 severity: high
 must_know: false
 sources:

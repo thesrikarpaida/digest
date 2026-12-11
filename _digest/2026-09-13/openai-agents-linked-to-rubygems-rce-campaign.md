@@ -2,7 +2,7 @@
 title: "OpenAI Agents Linked to RubyGems RCE Campaign"
 date: 2026-09-12 09:07:56 +0000
 section: feed
-tags: [ai, rce, supply-chain, threat-actor]
+tags: [ai-security, vulnerability, supply-chain]
 severity: high
 must_know: false
 sources:

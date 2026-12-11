@@ -2,7 +2,7 @@
 title: "North Korean Hackers Use Steganography in SVG Images to Deliver OtterCookie Malware"
 date: 2026-07-17 13:48:56 +0000
 section: feed
-tags: [apt, malware, steganography, north-korea]
+tags: [threat-intel, malware]
 severity: high
 must_know: false
 sources:

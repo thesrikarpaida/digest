@@ -2,7 +2,7 @@
 title: "Iran-Linked Group Escalates Attacks on U.S. and U.K. Water and Energy Systems"
 date: 2026-12-03 05:44:47 +0000
 section: feed
-tags: [ics, threat-actor, critical-infrastructure, iran]
+tags: [ics-ot, threat-intel]
 severity: high
 must_know: false
 sources:

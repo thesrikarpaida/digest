@@ -2,7 +2,7 @@
 title: "Over 400 Arch Linux AUR Packages Hijacked with Infostealer and eBPF Rootkit"
 date: 2026-06-12 19:33:25 +0000
 section: feed
-tags: [supply-chain, linux, aur, infostealer]
+tags: [supply-chain, linux, malware]
 severity: critical
 must_know: true
 sources:

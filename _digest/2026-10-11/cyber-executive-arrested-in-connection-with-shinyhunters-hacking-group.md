@@ -2,7 +2,7 @@
 title: "Cyber Executive Arrested in Connection with ShinyHunters Hacking Group"
 date: 2026-10-10 15:07:54 +0000
 section: feed
-tags: [cybercrime, shinyhunters, fbi, arrest]
+tags: [cybercrime, policy]
 severity: high
 must_know: false
 sources:

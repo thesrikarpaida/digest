@@ -2,7 +2,7 @@
 title: "Fake Google Meet Updates Deliver AgtaBackup RAT via Abused RMM Tools"
 date: 2026-11-08 14:29:11 +0000
 section: feed
-tags: [malware, rat, social-engineering, rmm]
+tags: [malware, phishing]
 severity: high
 must_know: false
 sources:

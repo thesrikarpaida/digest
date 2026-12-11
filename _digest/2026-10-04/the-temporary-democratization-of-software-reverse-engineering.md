@@ -2,7 +2,7 @@
 title: "The Temporary Democratization of Software Reverse Engineering"
 date: 2026-10-03 00:00:00 +0000
 section: deep-dives
-tags: [reverse-engineering, tooling, research, education]
+tags: [reverse-engineering, tooling]
 severity: medium
 must_know: false
 sources:

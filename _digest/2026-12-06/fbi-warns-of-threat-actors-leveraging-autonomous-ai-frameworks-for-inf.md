@@ -2,7 +2,7 @@
 title: "FBI Warns of Threat Actors Leveraging Autonomous AI Frameworks for Infrastructure Attacks"
 date: 2026-12-05 17:28:53 +0000
 section: feed
-tags: [fbi, ai, threat-intelligence, critical-infrastructure]
+tags: [policy, ai-security, threat-intel]
 severity: high
 must_know: false
 sources:

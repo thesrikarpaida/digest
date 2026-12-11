@@ -2,7 +2,7 @@
 title: "Google Fixes 1,442 Chrome Flaws, Many with AI Assistance"
 date: 2026-07-31 12:51:52 +0000
 section: feed
-tags: [chrome, vulnerability, ai, browser-security]
+tags: [web, vulnerability, ai-security]
 severity: high
 must_know: false
 sources:

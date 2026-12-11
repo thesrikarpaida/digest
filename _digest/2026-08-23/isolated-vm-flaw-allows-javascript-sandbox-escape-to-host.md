@@ -2,7 +2,7 @@
 title: "Isolated-vm Flaw Allows JavaScript Sandbox Escape to Host"
 date: 2026-08-20 13:48:24 +0000
 section: feed
-tags: [javascript, sandbox-escape, vulnerability, open-source]
+tags: [vulnerability, tooling]
 severity: high
 must_know: false
 sources:

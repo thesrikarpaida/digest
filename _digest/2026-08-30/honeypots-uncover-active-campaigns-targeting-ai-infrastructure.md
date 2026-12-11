@@ -2,7 +2,7 @@
 title: "Honeypots Uncover Active Campaigns Targeting AI Infrastructure"
 date: 2026-08-27 16:33:16 +0000
 section: feed
-tags: [ai-security, honeypot, rce, prompt-injection]
+tags: [ai-security, vulnerability, llm]
 severity: high
 must_know: false
 sources:

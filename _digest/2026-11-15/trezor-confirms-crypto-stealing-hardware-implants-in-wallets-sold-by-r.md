@@ -2,7 +2,7 @@
 title: "Trezor Confirms Crypto-Stealing Hardware Implants in Wallets Sold by Reseller"
 date: 2026-11-13 19:38:36 +0000
 section: feed
-tags: [cryptocurrency, hardware-wallet, supply-chain, trezor]
+tags: [cybercrime, hardware, supply-chain]
 severity: critical
 must_know: true
 sources:

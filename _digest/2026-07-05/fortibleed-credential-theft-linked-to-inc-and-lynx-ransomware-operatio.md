@@ -2,7 +2,7 @@
 title: "FortiBleed Credential Theft Linked to INC and Lynx Ransomware Operations"
 date: 2026-07-02 08:00:49 +0000
 section: feed
-tags: [fortinet, ransomware, credential-theft]
+tags: [network, ransomware, identity]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Browser Extensions Used for Chromium C2 Persistence and Cookie Theft"
 date: 2026-08-13 16:00:00 +0000
 section: deep-dives
-tags: [browser-security, c2, persistence, cookie-theft]
+tags: [web, red-team, identity]
 severity: high
 must_know: false
 sources:

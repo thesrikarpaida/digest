@@ -2,7 +2,7 @@
 title: "Burger King Japan Suffers Data Breach Exposing 11 Million Customer Records"
 date: 2026-10-16 12:01:29 +0000
 section: feed
-tags: [data-breach, burger-king, japan, customer-data]
+tags: [data-breach]
 severity: high
 must_know: false
 sources:

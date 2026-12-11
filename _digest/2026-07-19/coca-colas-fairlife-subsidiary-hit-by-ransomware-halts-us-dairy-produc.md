@@ -2,7 +2,7 @@
 title: "Coca-Cola's Fairlife Subsidiary Hit by Ransomware, Halts US Dairy Production"
 date: 2026-07-16 21:09:41 +0000
 section: feed
-tags: [ransomware, breach, critical-infrastructure, manufacturing]
+tags: [ransomware, data-breach, ics-ot]
 severity: high
 must_know: false
 sources:

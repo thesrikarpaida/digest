@@ -2,7 +2,7 @@
 title: "CTO of 'RansomwareHelp' Indicted for Wire Fraud in Decryption Scam"
 date: 2026-11-21 00:36:39 +0000
 section: feed
-tags: [ransomware, fraud, fbi, cybercrime]
+tags: [ransomware, cybercrime, policy]
 severity: medium
 must_know: false
 sources:

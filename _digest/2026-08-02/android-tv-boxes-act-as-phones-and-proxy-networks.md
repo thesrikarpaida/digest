@@ -2,7 +2,7 @@
 title: "Android TV Boxes Act as Phones and Proxy Networks"
 date: 2026-07-31 14:45:01 +0000
 section: feed
-tags: [malware, ad-fraud, iot-security, privacy]
+tags: [malware, cybercrime, hardware]
 severity: high
 must_know: false
 sources:

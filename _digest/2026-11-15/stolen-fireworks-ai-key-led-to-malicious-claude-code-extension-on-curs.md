@@ -2,7 +2,7 @@
 title: "Stolen Fireworks AI Key Led to Malicious Claude Code Extension on Cursor"
 date: 2026-11-15 08:22:04 +0000
 section: feed
-tags: [ai, supply-chain, breach, cursor]
+tags: [ai-security, supply-chain, data-breach]
 severity: high
 must_know: false
 sources:

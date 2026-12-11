@@ -6,9 +6,9 @@ title: TOP PICKS
 digest_paginate: must_know
 ---
 
-<p class="digest-intro">The highest-impact items — the "if you only read one thing today" list, pulled from across every section.</p>
+<p class="digest-intro">The highest-impact items, pulled from every section: the biggest news stories, plus the standout Skill Building read and People post each week. The line under each one says where it came from.</p>
 
-{% include digest-list.html items=page.digest_items %}
+{% include digest-list.html items=page.digest_items show_section=true %}
 {% include digest-pager.html %}
 
 <script>

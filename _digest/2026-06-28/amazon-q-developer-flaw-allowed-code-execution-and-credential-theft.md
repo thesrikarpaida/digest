@@ -2,7 +2,7 @@
 title: "Amazon Q Developer Flaw Allowed Code Execution and Credential Theft"
 date: 2026-06-26 13:53:00 +0000
 section: feed
-tags: [cve, cloud-security, ai-security, supply-chain]
+tags: [vulnerability, cloud, ai-security]
 severity: critical
 must_know: true
 sources:

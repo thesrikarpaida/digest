@@ -7,6 +7,8 @@ layout: default
 <article class="digest-post px-1">
   <header class="digest-post__head">
     {% if page.severity %}<span class="sev sev--{{ page.severity }}">{{ page.severity | upcase }}</span>{% endif %}
+    {% if page.level %}<span class="lvl lvl--{{ page.level }}">{{ page.level | upcase }}</span>{% endif %}
+    {% if page.author %}<span class="digest-post__author">{{ page.author | escape }}</span>{% endif %}
     <time class="digest-post__date">{{ page.date | date: "%B %-d, %Y" }}</time>
   </header>
 
@@ -33,7 +35,13 @@ layout: default
   </footer>
   {% endif %}
 
-  <a class="digest-post__back" href="{{ '/' | relative_url }}">&larr; Back to the feed</a>
+  {%- case page.section -%}
+    {%- when "skills" -%}{%- assign back_url = "/skills/" -%}{%- assign back_label = "Skill Building" -%}
+    {%- when "people" -%}{%- assign back_url = "/people/" -%}{%- assign back_label = "People" -%}
+    {%- when "deep-dives" -%}{%- assign back_url = "/deep-dives/" -%}{%- assign back_label = "Deep Dives" -%}
+    {%- else -%}{%- assign back_url = "/" -%}{%- assign back_label = "the feed" -%}
+  {%- endcase %}
+  <a class="digest-post__back" href="{{ back_url | relative_url }}">&larr; Back to {{ back_label }}</a>
 </article>
 
 <!-- This is a digest item, not a blog post: relabel the breadcrumb root. -->

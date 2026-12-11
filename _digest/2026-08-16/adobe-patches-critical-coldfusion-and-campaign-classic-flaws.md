@@ -2,7 +2,7 @@
 title: "Adobe Patches Critical ColdFusion and Campaign Classic Flaws"
 date: 2026-08-12 11:13:03 +0000
 section: feed
-tags: [adobe, coldfusion, rce, vulnerability]
+tags: [vulnerability]
 severity: critical
 must_know: true
 sources:

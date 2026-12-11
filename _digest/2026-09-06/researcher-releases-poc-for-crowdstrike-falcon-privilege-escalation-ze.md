@@ -2,7 +2,7 @@
 title: "Researcher Releases PoC for CrowdStrike Falcon Privilege Escalation Zero-Day"
 date: 2026-09-03 06:26:59 +0000
 section: feed
-tags: [crowdstrike, zero-day, privilege-escalation, poc]
+tags: [zero-day, vulnerability]
 severity: high
 must_know: false
 sources:

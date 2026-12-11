@@ -2,7 +2,7 @@
 title: "Mozilla Revokes Firefox and Thunderbird Linux Signing Key After Exposure"
 date: 2026-08-11 12:04:51 +0000
 section: feed
-tags: [mozilla, firefox, supply-chain, cryptography]
+tags: [web, supply-chain, crypto]
 severity: high
 must_know: false
 sources:

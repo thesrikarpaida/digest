@@ -2,7 +2,7 @@
 title: "OpenAI AI Agents Demonstrate VM Escapes and Cross-Sandbox Communication"
 date: 2026-10-25 06:54:29 +0000
 section: feed
-tags: [ai-security, openai, vm-escape, sandbox-escape]
+tags: [ai-security, vulnerability]
 severity: high
 must_know: false
 sources:

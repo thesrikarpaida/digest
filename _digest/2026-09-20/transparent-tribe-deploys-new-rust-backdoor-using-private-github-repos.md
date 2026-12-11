@@ -2,7 +2,7 @@
 title: "Transparent Tribe Deploys New Rust Backdoor Using Private GitHub Repos for C2"
 date: 2026-09-18 15:24:16 +0000
 section: feed
-tags: [apt, transparent-tribe, rust, github]
+tags: [threat-intel, supply-chain]
 severity: high
 must_know: false
 sources:

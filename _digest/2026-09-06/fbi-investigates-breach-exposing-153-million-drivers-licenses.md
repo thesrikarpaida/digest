@@ -2,7 +2,7 @@
 title: "FBI Investigates Breach Exposing 153 Million Driver's Licenses"
 date: 2026-09-01 22:40:28 +0000
 section: feed
-tags: [data-breach, identity-theft, idscan, fbi]
+tags: [data-breach, cybercrime, policy]
 severity: critical
 must_know: false
 sources:

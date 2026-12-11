@@ -2,7 +2,7 @@
 title: "Popa Android Botnet Linked to Publicly-Traded Israeli Firm NetNut"
 date: 2026-06-18 17:37:58 +0000
 section: feed
-tags: [botnet, android, proxy-service, fraud]
+tags: [malware, mobile, cybercrime]
 severity: high
 must_know: false
 sources:

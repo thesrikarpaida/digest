@@ -2,7 +2,7 @@
 title: "Cryptographic Context Injection Attack Can Steal Grok Chat Data"
 date: 2026-08-20 14:36:27 +0000
 section: feed
-tags: [ai, chatbot, data-exfiltration, vulnerability]
+tags: [ai-security, data-breach, vulnerability]
 severity: high
 must_know: false
 sources:

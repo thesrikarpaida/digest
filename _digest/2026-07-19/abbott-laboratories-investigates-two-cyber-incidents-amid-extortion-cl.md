@@ -2,7 +2,7 @@
 title: "Abbott Laboratories Investigates Two Cyber Incidents Amid Extortion Claims"
 date: 2026-07-17 20:45:52 +0000
 section: feed
-tags: [breach, healthcare, ransomware, extortion]
+tags: [data-breach, ransomware]
 severity: high
 must_know: false
 sources:

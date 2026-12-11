@@ -2,7 +2,7 @@
 title: "AI-Driven Attacks Compromise 24 Check Point Management Servers"
 date: 2026-11-25 06:50:19 +0000
 section: feed
-tags: [ai-attacks, check-point, threat-actor, critical-infrastructure]
+tags: [ai-security, network, threat-intel]
 severity: high
 must_know: true
 sources:

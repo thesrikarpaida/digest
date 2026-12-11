@@ -2,7 +2,7 @@
 title: "56 Million Accounts Exposed in June 2026 Stealer Log Dump"
 date: 2026-06-15 19:30:15 +0000
 section: feed
-tags: [data-breach, infostealer, passwords, credential-stuffing]
+tags: [data-breach, malware, identity]
 severity: critical
 must_know: true
 sources:

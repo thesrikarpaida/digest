@@ -2,7 +2,7 @@
 title: "Bypassing EDR with Local AI"
 date: 2026-09-24 02:34:40 +0000
 section: deep-dives
-tags: [edr-evasion, ai-security, offensive-security, red-teaming]
+tags: [red-team, ai-security]
 severity: high
 must_know: false
 sources:

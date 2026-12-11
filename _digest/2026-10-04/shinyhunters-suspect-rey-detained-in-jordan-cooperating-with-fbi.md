@@ -2,7 +2,7 @@
 title: "ShinyHunters Suspect 'Rey' Detained in Jordan, Cooperating with FBI"
 date: 2026-10-03 19:09:38 +0000
 section: feed
-tags: [cybercrime, law-enforcement, threat-actor]
+tags: [cybercrime, policy, threat-intel]
 severity: high
 must_know: true
 sources:

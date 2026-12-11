@@ -2,7 +2,7 @@
 title: "FBI Systems Reportedly Breached Again, Targeting National Police Database"
 date: 2026-11-21 14:26:04 +0000
 section: feed
-tags: [fbi, breach, government, national-security]
+tags: [policy, data-breach]
 severity: critical
 must_know: false
 sources:

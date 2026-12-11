@@ -2,7 +2,7 @@
 title: "SilentAir Hijacks Asian Telecom Networks for SMS 2FA Interception and Espionage"
 date: 2026-11-13 11:10:40 +0000
 section: feed
-tags: [state-sponsored, telecom, espionage, 2fa-bypass]
+tags: [threat-intel, vulnerability]
 severity: high
 must_know: false
 sources:

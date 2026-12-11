@@ -2,7 +2,7 @@
 title: "OpenRouter Drops Providers After Months of AI Prompt Theft Discovered"
 date: 2026-11-22 05:06:55 +0000
 section: feed
-tags: [ai, data-breach, prompt-theft, cloud-security]
+tags: [ai-security, data-breach, cloud]
 severity: high
 must_know: false
 sources:

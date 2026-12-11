@@ -2,7 +2,7 @@
 title: "Two Root RCE Flaws Discovered in Unitree G1 EDU Humanoid Robot"
 date: 2026-08-28 12:07:24 +0000
 section: feed
-tags: [robotics, rce, bluetooth, cve]
+tags: [ics-ot, vulnerability]
 severity: critical
 must_know: false
 sources:

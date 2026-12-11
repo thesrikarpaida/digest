@@ -2,7 +2,7 @@
 title: "Critical cPanel Flaw Allows Root Control of Entire Hosting Server"
 date: 2026-08-28 09:45:15 +0000
 section: feed
-tags: [cpanel, rce, privilege-escalation, hosting]
+tags: [vulnerability]
 severity: critical
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Unprecedented Number of Apple Users Receive Spyware Alerts"
 date: 2026-08-20 17:52:13 +0000
 section: feed
-tags: [apple, spyware, nation-state, mobile-security]
+tags: [malware, threat-intel, mobile]
 severity: high
 must_know: false
 sources:

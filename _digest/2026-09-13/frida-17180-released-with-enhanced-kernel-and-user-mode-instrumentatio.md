@@ -2,7 +2,7 @@
 title: "Frida 17.18.0 Released with Enhanced Kernel and User-Mode Instrumentation"
 date: 2026-09-09 18:37:30 +0000
 section: deep-dives
-tags: [frida, reverse-engineering, instrumentation, tooling]
+tags: [mobile, reverse-engineering, tooling]
 severity: low
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Kimwolf v7 Android Botnet Uses HTTP/2 DDoS and Ethereum ENS for Resilience"
 date: 2026-08-11 19:36:37 +0000
 section: feed
-tags: [botnet, android, iot, ddos]
+tags: [malware, mobile, hardware]
 severity: high
 must_know: false
 sources:

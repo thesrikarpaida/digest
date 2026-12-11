@@ -2,7 +2,7 @@
 title: "Critical Docker Sandboxes Flaw Allows macOS Host File Access"
 date: 2026-09-17 15:37:56 +0000
 section: feed
-tags: [docker, macos, sandbox-escape, privilege-escalation]
+tags: [cloud, macos, vulnerability]
 severity: critical
 must_know: true
 sources:

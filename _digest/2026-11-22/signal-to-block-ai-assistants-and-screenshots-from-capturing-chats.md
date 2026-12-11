@@ -2,7 +2,7 @@
 title: "Signal to Block AI Assistants and Screenshots from Capturing Chats"
 date: 2026-11-22 15:15:25 +0000
 section: feed
-tags: [signal, privacy, ai, mobile-security]
+tags: [privacy, ai-security, mobile]
 severity: medium
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "iTerm2 Arbitrary Command Execution via Kitty Image Protocol"
 date: 2026-11-21 00:00:00 +0000
 section: feed
-tags: [iterm2, rce, terminal, vulnerability]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

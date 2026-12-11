@@ -2,7 +2,7 @@
 title: "Critical Zimbra Flaw Allows Remote Code Execution via Crafted Emails"
 date: 2026-07-11 06:45:55 +0000
 section: feed
-tags: [vulnerability, xss, zimbra, code-execution]
+tags: [vulnerability, web]
 severity: critical
 must_know: false
 sources:

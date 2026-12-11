@@ -2,7 +2,7 @@
 title: "Critical NetScaler Flaw Allows Authentication Bypass"
 date: 2026-08-20 13:35:13 +0000
 section: feed
-tags: [citrix, netscaler, authentication-bypass, vulnerability]
+tags: [network, vulnerability]
 severity: critical
 must_know: true
 sources:

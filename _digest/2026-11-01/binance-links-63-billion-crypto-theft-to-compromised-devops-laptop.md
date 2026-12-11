@@ -2,7 +2,7 @@
 title: "Binance Links $6.3 Billion Crypto Theft to Compromised DevOps Laptop"
 date: 2026-10-30 09:18:13 +0000
 section: feed
-tags: [binance, breach, cryptocurrency, devops]
+tags: [data-breach, cybercrime]
 severity: critical
 must_know: false
 sources:

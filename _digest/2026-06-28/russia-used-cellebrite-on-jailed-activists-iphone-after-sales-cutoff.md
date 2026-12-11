@@ -2,7 +2,7 @@
 title: "Russia Used Cellebrite on Jailed Activist's iPhone After Sales Cutoff"
 date: 2026-06-26 08:49:35 +0000
 section: feed
-tags: [surveillance, forensics, russia, privacy]
+tags: [privacy, dfir, threat-intel]
 severity: medium
 must_know: false
 sources:

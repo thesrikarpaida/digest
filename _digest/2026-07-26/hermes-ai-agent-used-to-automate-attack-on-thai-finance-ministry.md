@@ -2,7 +2,7 @@
 title: "Hermes AI Agent Used to Automate Attack on Thai Finance Ministry"
 date: 2026-07-24 19:09:09 +0000
 section: feed
-tags: [ai-security, threat-actor, automation]
+tags: [ai-security, threat-intel, tooling]
 severity: high
 must_know: false
 sources:

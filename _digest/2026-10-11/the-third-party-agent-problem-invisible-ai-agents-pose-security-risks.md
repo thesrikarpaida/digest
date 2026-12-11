@@ -2,7 +2,7 @@
 title: "The Third-Party Agent Problem: Invisible AI Agents Pose Security Risks"
 date: 2026-10-10 11:00:00 +0000
 section: feed
-tags: [ai-security, third-party, identity, shadow-it]
+tags: [ai-security, supply-chain, identity]
 severity: high
 must_know: false
 sources:

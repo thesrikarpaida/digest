@@ -2,7 +2,7 @@
 title: "Tensorlake npm Package Compromised to Deliver Shai-Hulud Credential-Stealing Worm"
 date: 2026-10-08 05:46:20 +0000
 section: feed
-tags: [supply-chain, npm, malware, credential-theft]
+tags: [supply-chain, malware, identity]
 severity: critical
 must_know: false
 sources:

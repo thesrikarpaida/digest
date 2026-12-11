@@ -2,7 +2,7 @@
 title: "Malicious Roblox-Themed Chrome Extensions Promoted via Hundreds of YouTube Videos"
 date: 2026-12-04 14:15:23 +0000
 section: feed
-tags: [malware, youtube, social-engineering, infostealer]
+tags: [malware, phishing]
 severity: medium
 must_know: false
 sources:

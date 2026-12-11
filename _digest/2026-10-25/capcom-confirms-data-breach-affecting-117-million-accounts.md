@@ -2,7 +2,7 @@
 title: "Capcom Confirms Data Breach Affecting 11.7 Million Accounts"
 date: 2026-10-22 20:22:45 +0000
 section: feed
-tags: [data-breach, gaming, capcom, customer-data]
+tags: [data-breach]
 severity: high
 must_know: false
 sources:

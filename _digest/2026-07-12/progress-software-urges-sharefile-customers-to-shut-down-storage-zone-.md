@@ -2,7 +2,7 @@
 title: "Progress Software Urges ShareFile Customers to Shut Down Storage Zone Controllers Due to Credible Threat"
 date: 2026-07-10 16:30:00 +0000
 section: feed
-tags: [vulnerability, data-breach, incident-response, sharefile]
+tags: [vulnerability, data-breach, dfir]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "One-Click 'SearchLeak' Attack on Microsoft 365 Copilot Could Steal Sensitive Data"
 date: 2026-06-15 15:09:05 +0000
 section: feed
-tags: [microsoft-365, copilot, prompt-injection, data-exfiltration]
+tags: [identity, ai-security, llm]
 severity: critical
 must_know: true
 sources:

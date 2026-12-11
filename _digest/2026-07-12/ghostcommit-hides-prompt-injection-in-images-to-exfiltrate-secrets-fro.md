@@ -2,7 +2,7 @@
 title: "'Ghostcommit' Hides Prompt Injection in Images to Exfiltrate Secrets from AI Agents"
 date: 2026-07-11 09:03:57 +0000
 section: feed
-tags: [ai-security, prompt-injection, data-exfiltration, ai-agents]
+tags: [ai-security, llm, data-breach]
 severity: high
 must_know: true
 sources:

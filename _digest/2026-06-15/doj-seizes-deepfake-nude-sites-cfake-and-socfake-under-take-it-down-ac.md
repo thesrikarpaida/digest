@@ -2,7 +2,7 @@
 title: "DOJ Seizes Deepfake Nude Sites CFAKE and SOCFAKE Under TAKE IT DOWN Act"
 date: 2026-06-15 21:56:55 +0000
 section: feed
-tags: [deepfake, ai-abuse, law-enforcement, nonconsensual-imagery]
+tags: [ai-security, policy]
 severity: high
 must_know: false
 sources:

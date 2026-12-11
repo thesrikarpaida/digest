@@ -2,7 +2,7 @@
 title: "Trezor Warns of Suspected Hardware Implant in Wallets Sold by Reseller"
 date: 2026-10-30 15:58:20 +0000
 section: feed
-tags: [hardware-wallet, supply-chain, cryptocurrency, breach]
+tags: [hardware, cybercrime, supply-chain]
 severity: critical
 must_know: true
 sources:

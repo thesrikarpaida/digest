@@ -2,7 +2,7 @@
 title: "China-Linked Hackers Backdoored Linux Login Software for Decade-Long Persistence"
 date: 2026-06-12 18:17:55 +0000
 section: deep-dives
-tags: [threat-actor, linux, backdoor, persistence]
+tags: [threat-intel, linux, malware]
 severity: high
 must_know: false
 sources:

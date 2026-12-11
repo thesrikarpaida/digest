@@ -2,7 +2,7 @@
 title: "Death By A Thousand PaperCuts: PaperCut Pre-Auth RCE Chain and Patch Bypasses"
 date: 2026-10-09 17:31:14 +0000
 section: deep-dives
-tags: [rce, vulnerability, exploit, papercut]
+tags: [vulnerability]
 severity: critical
 must_know: false
 sources:

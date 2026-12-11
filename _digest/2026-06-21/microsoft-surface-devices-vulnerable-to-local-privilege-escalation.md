@@ -2,7 +2,7 @@
 title: "Microsoft Surface Devices Vulnerable to Local Privilege Escalation"
 date: 2026-06-20 21:01:50 +0000
 section: feed
-tags: [privilege-escalation, microsoft-surface, windows]
+tags: [vulnerability, windows]
 severity: critical
 must_know: true
 sources:

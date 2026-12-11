@@ -2,7 +2,7 @@
 title: "Unpatched OnePlus Flaws Allow Installed Android Apps to Gain Root Without Permissions"
 date: 2026-09-24 18:10:18 +0000
 section: feed
-tags: [oneplus, android, root-access, privilege-escalation]
+tags: [mobile, ics-ot, vulnerability]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "New GigaWiper Windows Backdoor Bundles Disk Wiping, Fake Ransomware, and Spyware"
 date: 2026-07-09 18:08:07 +0000
 section: feed
-tags: [malware, wiper, ransomware, windows]
+tags: [malware, ransomware, windows]
 severity: high
 must_know: false
 sources:

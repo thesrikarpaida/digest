@@ -2,7 +2,7 @@
 title: "Police Dismantle KillSec Ransomware Gang, Allegedly Led by 16-Year-Old"
 date: 2026-10-01 14:25:14 +0000
 section: feed
-tags: [ransomware, law-enforcement, cybercrime]
+tags: [ransomware, policy, cybercrime]
 severity: high
 must_know: true
 sources:

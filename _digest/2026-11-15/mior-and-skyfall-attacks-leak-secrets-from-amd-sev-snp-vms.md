@@ -2,7 +2,7 @@
 title: "Mior and Skyfall Attacks Leak Secrets from AMD SEV-SNP VMs"
 date: 2026-11-13 15:27:05 +0000
 section: feed
-tags: [amd, sev-snp, virtualization, side-channel]
+tags: [cloud]
 severity: high
 must_know: false
 sources:

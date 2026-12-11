@@ -2,7 +2,7 @@
 title: "ownCloud Server 11.0.0 Released with 11 Security Fixes"
 date: 2026-07-31 18:06:49 +0000
 section: feed
-tags: [owncloud, security-update, vulnerability, file-sharing]
+tags: [cloud, vulnerability]
 severity: medium
 must_know: false
 sources:

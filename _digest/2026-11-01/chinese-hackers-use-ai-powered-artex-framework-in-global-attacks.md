@@ -2,7 +2,7 @@
 title: "Chinese Hackers Use AI-Powered ARTEX Framework in Global Attacks"
 date: 2026-10-30 16:58:44 +0000
 section: feed
-tags: [apt, china, ai, malware]
+tags: [threat-intel, ai-security, malware]
 severity: high
 must_know: false
 sources:

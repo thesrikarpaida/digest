@@ -2,7 +2,7 @@
 title: "Critical Check Point Management Flaw Allows Unauthenticated Root Code Execution"
 date: 2026-09-17 18:08:28 +0000
 section: feed
-tags: [check-point, rce, root-privileges, unauthenticated]
+tags: [network, vulnerability, ics-ot]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "Levi Strauss & Co. Suffers Corporate Data Theft via Social Engineering"
 date: 2026-08-07 15:48:20 +0000
 section: feed
-tags: [social-engineering, data-breach, corporate-security, levi-strauss]
+tags: [phishing, data-breach]
 severity: medium
 must_know: false
 sources:

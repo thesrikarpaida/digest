@@ -2,7 +2,7 @@
 title: "Behind the Console: AWS AiTM Phishing Kit Harvests Credentials and MFA"
 date: 2026-06-24 00:00:00 +0000
 section: feed
-tags: [phishing, aitm, aws, mfa-bypass]
+tags: [phishing, aws, identity]
 severity: high
 must_know: false
 sources:

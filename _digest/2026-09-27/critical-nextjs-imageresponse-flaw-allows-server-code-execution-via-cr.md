@@ -2,7 +2,7 @@
 title: "Critical Next.js ImageResponse Flaw Allows Server Code Execution via Crafted SVG"
 date: 2026-09-23 07:04:40 +0000
 section: feed
-tags: [nextjs, rce, web-vulnerability, svg]
+tags: [web, vulnerability]
 severity: high
 must_know: false
 sources:

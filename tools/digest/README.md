@@ -10,19 +10,46 @@ alongside your existing blog posts.
 
 ## How it fits together
 
+The pipeline runs three **streams**. Each one reads its own feed lists in
+`categorized/`, curates with its own prompt, and publishes into its own
+`section`, which is what the tab pages filter on:
+
+| Stream | Feed lists | Section(s) | What the model does |
+|--------|-----------|------------|---------------------|
+| `news` | `news.txt`, `other.txt` | `feed`, `deep-dives` (+ `must_know` for TOP PICKS) | Picks what matters, dedupes stories across outlets, rewrites headlines, assigns severity |
+| `skills` | `skill-building.txt` | `skills` (SKILL BUILDING tab) | Picks posts you can learn a technique from, steered by `DIGEST_INTERESTS`; tags from a fixed topic list plus a level |
+| `people` | `people.txt` | `people` (PEOPLE tab) | Light filter over individual bloggers; keeps the author's title, credits the author, tags by topic |
+
 ```
-feeds.txt ──► build_digest.py ──► _posts/*.md ──► Chirpy build ──► /blog
-                   │                    ▲
-                   ├─ OpenRouter (curate + summarize)
-                   └─ state/seen.json (dedupe across runs)
+categorized/*.txt ──► build_digest.py (one pass per stream) ──► _digest/<date>/*.md ──► Chirpy build
+                          │
+                          ├─ Gemini → OpenRouter (curate + summarize)
+                          └─ state/seen.json (dedupe across runs)
 ```
 
+- **Pinned people.** Put `# pin` after a URL in `people.txt` (e.g.
+  `https://probl.me/rss.xml  # pin`) and every new post from that feed is
+  published, whatever the topic. The code adds pinned posts back even if the
+  model drops them.
+- **Topic tags** for every stream come from `TOPIC_TAGS` in
+  `build_digest.py` (1-3 per item), so the same subject always lands on the
+  same tag. The TAGS tab lists them all, and `/tags/<tag>/` shows everything
+  on that tag across News, Skill Building, People and blog posts. SKILL
+  BUILDING and PEOPLE also get tag chips that filter within the section
+  (`/skills/tags/<tag>/`). Both are built by `_plugins/digest-paginator.rb`.
+- **Older items** were retagged onto the same list with `retag.py` (Dec 2026).
+  If you change `TOPIC_TAGS`, update its mapping and run
+  `python retag.py --dry-run` to see the effect before rewriting.
+- **Adding a feed:** put it in the list for the section it should appear in.
+  `feeds.txt` is the original single list, kept for reference; it is only
+  read if `categorized/` is missing.
 - **Sections are set with a `section` field** (not categories). A post with
   `section: feed` shows on the FEED page; `section: deep-dives` shows on DEEP
   DIVES. Any post with `must_know: true` also appears on TOP PICKS. These tab
-  pages live in `_tabs/`. (Categories are not used anywhere in this repo.)
+  pages live in `_tabs/`.
 - **Dedup state** lives in `state/seen.json` and is committed, so the scheduled
-  job never reprocesses the same article.
+  job never reprocesses the same article. If curation fails for one stream,
+  only that stream's items stay unseen for the next run.
 
 ## Running locally
 
@@ -38,7 +65,7 @@ python build_digest.py             # actually write posts into ../../_posts
 Then preview the site (from the repo root) with Docker:
 
 ```bash
-docker compose up --build      # http://localhost:4000/blog/
+docker compose up --build      # http://localhost:4000/digest/
 ```
 
 ## Providers & keys
@@ -110,21 +137,52 @@ Everything is configured with environment variables.
 | `GEMINI_MAX_OUTPUT_TOKENS` | `16384` | Max length of Gemini's reply (not a billing limit) |
 | `OPENROUTER_MODEL` | `meta-llama/llama-3.3-70b-instruct:free` | OpenRouter fallback model |
 | `DIGEST_LOOKBACK_HOURS` | `180` | How far back a feed item counts as "new" (~7.5 days) |
-| `DIGEST_MAX_CANDIDATES` | `120` | Items pulled before the model curates (Gemini) |
-| `DIGEST_MAX_PUBLISH` | `20` | Max posts published per run |
-| `DIGEST_MAX_MUST_KNOW` | `5` | Max items flagged Top Pick per run |
+| `DIGEST_MAX_CANDIDATES` | `120` | NEWS items pulled before the model curates (Gemini) |
+| `DIGEST_STREAMS` | `news,skills,people` | Which streams to run |
+| `DIGEST_MAX_PUBLISH` | `20` | Max NEWS posts published per run |
+| `DIGEST_SKILLS_MAX_PUBLISH` | `12` | Max SKILL BUILDING posts per run |
+| `DIGEST_SKILLS_MAX_CANDIDATES` | `100` | SKILL BUILDING items sent to the model |
+| `DIGEST_INTERESTS` | (built in) | What SKILL BUILDING should favour |
+| `DIGEST_PEOPLE_MAX_PUBLISH` | `25` | Max PEOPLE posts per run (pinned feeds always added) |
+| `DIGEST_PEOPLE_MAX_CANDIDATES` | `120` | PEOPLE items sent to the model |
+| `DIGEST_SKILLS_MAX_MUST_KNOW` | `1` | SKILL BUILDING items that can go to TOP PICKS per run |
+| `DIGEST_PEOPLE_MAX_MUST_KNOW` | `1` | PEOPLE items that can go to TOP PICKS per run |
+| `DIGEST_MAX_MUST_KNOW` | `5` | Max NEWS items flagged Top Pick per run |
 | `OPENROUTER_MAX_CANDIDATES` | `40` | Fallback only: cap on the core-feed slice sent to OpenRouter |
 | `DIGEST_FETCH_WORKERS` | `24` | Feeds fetched in parallel (the slow step otherwise) |
 | `DIGEST_HOST_GAP` | `0.8` | Min seconds between requests to the same host (avoids rate-limit cascades) |
+| `DIGEST_DEAD_FEED_RUNS` | `4` | Failed runs in a row before a feed counts as dead |
+| `DIGEST_DEAD_FEED_DAYS` | `30` | Days since a feed last worked before it counts as dead |
 | `DIGEST_ALLOW_RAW_FALLBACK` | `false` | If all LLMs fail, publish nothing (`false`) vs. raw link posts (`true`) |
 | `DIGEST_VERBOSE` | `false` | List every unreachable feed vs. just a count (also `--verbose`) |
 
-Edit `feeds.txt` to add/remove sources (one URL per line, `#` for comments).
-It holds (near-)all of Graham Helton's list
-(<https://grahamhelton.com/blog/rss-feeds>), with a high-signal "core" block at
-the top. It is intentionally broad; the model curates the noise, and
-`DIGEST_MAX_CANDIDATES` bounds each run. Trim the extended block if you want
-less volume.
+Edit the lists in `categorized/` to add/remove sources (one URL per line, `#`
+for comments, `# pin` after a URL in `people.txt` to pin it). Together they
+hold (near-)all of Graham Helton's list
+(<https://grahamhelton.com/blog/rss-feeds>), split by what each feed is for.
+They are intentionally broad; the model curates the noise, and each stream's
+candidate cap bounds a run.
+
+## Dead feeds
+
+Every real run records each feed's result in `state/feed-health.json`. A feed
+counts as **dead** once it has failed every run for `DIGEST_DEAD_FEED_RUNS`
+runs in a row (default 4) and `DIGEST_DEAD_FEED_DAYS` days (default 30) have
+passed since it last worked. On the weekly schedule that is about a month of
+misses, so a site that is down for a few days is never flagged. Feeds that
+return a page but no feed (a blog that moved, a parked domain) count as
+failures too.
+
+The run log ends with a one-line count when any feed is dead. Then:
+
+```bash
+python feed_health.py            # list dead feeds, with the list file and line
+python feed_health.py --failing  # also show feeds failing now but not dead yet
+python feed_health.py --prune    # comment dead feeds out of their lists
+```
+
+`--prune` keeps each line, prefixed with `# dead <date> (<error>):`, so a feed
+is easy to restore. Pinned feeds are never pruned, only reported.
 
 ## Logs & state
 
@@ -133,6 +191,8 @@ less volume.
   past run did.
 - `tools/digest/state/seen.json` — the dedupe ledger (committed). Only advances
   when curation actually succeeds.
+- `tools/digest/state/feed-health.json` — per-feed fetch history (committed),
+  read by `feed_health.py`.
 - For the **weekly run on GitHub**, `run.log` is not committed — view the output
   in the repo's **Actions** tab instead:
   *Actions → "Weekly Digest" → pick the run → `generate-and-deploy` job →

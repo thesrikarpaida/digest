@@ -2,7 +2,7 @@
 title: "Neural Override Python RAT Uses AI to Plan Attacks and Target SCADA Systems"
 date: 2026-12-02 15:00:42 +0000
 section: deep-dives
-tags: [malware, ai, scada, rat]
+tags: [malware, ai-security, ics-ot]
 severity: high
 must_know: false
 sources:

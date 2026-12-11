@@ -2,7 +2,7 @@
 title: "Bing Images Flaws Allowed RCE as SYSTEM on Microsoft Servers"
 date: 2026-07-24 11:45:17 +0000
 section: feed
-tags: [rce, microsoft, vulnerability, svg]
+tags: [vulnerability, web]
 severity: critical
 must_know: true
 sources:

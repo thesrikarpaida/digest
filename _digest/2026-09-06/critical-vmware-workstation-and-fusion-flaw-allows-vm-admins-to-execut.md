@@ -2,7 +2,7 @@
 title: "Critical VMware Workstation and Fusion Flaw Allows VM Admins to Execute Host Code"
 date: 2026-09-05 16:05:08 +0000
 section: feed
-tags: [vmware, virtualization, rce, privilege-escalation]
+tags: [cloud, vulnerability]
 severity: high
 must_know: false
 sources:

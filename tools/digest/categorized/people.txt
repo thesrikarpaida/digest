@@ -1,0 +1,251 @@
+# people.txt: 233 feeds
+# Blogs written by individual people. Read by the PEOPLE stream of
+# build_digest.py: every new post is listed (light filtering only), with a
+# short summary and topic tags, credited to its author.
+#
+# Add `# pin` after a URL to always include that feed's posts, whatever the
+# topic (for people you know and want to follow closely).
+
+# ==== Pinned: people I follow closely (1) =============================
+https://probl.me/rss.xml  # pin  (Richard Muffler, ReversingLabs; met at OneCon 2026)
+
+# ==== Personal researcher blogs (210) =================================
+# CORE
+https://blog.xpnsec.com/rss.xml
+https://blog.orange.tw/atom
+# EXTENDED
+http://feeds.feedburner.com/GynvaelColdwindPL
+https://0xdarkvortex.dev/feed.xml
+https://0xdf.gitlab.io/feed.xml
+https://0xsp.com/feed/
+https://0xsultan.github.io/feed.xml
+https://0xv1n.github.io/index.xml
+https://3sjay.github.io/feed.xml
+https://5pider.net/blog/atom.xml
+https://5stars217.github.io/feed.xml
+https://a13xp0p0v.github.io/feed.xml
+https://aadinternals.com/index.xml
+https://adamdoupe.com/atom.xml
+https://adamobeng.com/feed.xml
+https://adepts.of0x.cc/feed.xml
+https://alexplaskett.github.io/feed.xml
+https://amalmurali.me/index.xml
+https://amitschendel.github.io/feed.xml
+https://antoinevastel.com/feed.xml
+https://arseniyshestakov.com/index.xml
+https://artemonsecurity.blogspot.com/feeds/posts/default
+https://assume-breach.medium.com/feed
+https://badoption.eu/feed.xml
+https://billdemirkapi.me/rss/
+https://blog.bitsadmin.com/feed
+https://blog.checkymander.com/feed.xml
+https://blog.christophetd.fr/feed/
+https://blog.cryptographyengineering.com/feed/
+https://blog.didierstevens.com/feed/
+https://blog.hrncirik.net/atom.xml
+https://blog.karims.cloud/feed.xml
+https://blog.redxorblue.com/feeds/posts/default
+https://blog.ryotak.net/index.xml
+https://blog.slowerzs.net/index.xml
+https://blog.sunggwanchoi.com/rss/
+https://blog.washi.dev/feed.xml
+https://blog.whiteflag.io/index.xml
+https://bohops.com/feed/
+https://br0k3nlab.com/index.xml
+https://br0k3nlab.com/LoFP/index.xml
+https://breakdev.org/rss/
+https://bugs.xdavidhu.me/feed.xml
+https://cajundiscordian.medium.com/feed
+https://captmeelo.com/feed.xml
+https://cedowens.medium.com/feed
+https://cerbersec.com/feed.xml
+https://ch4ik0.github.io/index.xml
+https://chesterlebron.blogspot.com/feeds/posts/default
+https://cicada-8.medium.com/feed
+https://clearbluejar.github.io/feed
+https://clo.ng/index.xml
+https://cloudbrothers.info/index.xml
+https://connormcgarr.github.io/feed.xml
+https://csandker.io/feed.xml
+https://ctf.re/feed.xml
+https://cyb3rops.medium.com/feed
+https://cyberstoph.org/index.xml
+https://danaepp.com/feed
+https://danrevah.github.io/feed.xml
+https://dazzyddos.github.io/feed.xml
+https://decoder.cloud/feed/
+https://deda.lol/index.xml
+https://dfir.ch/index.xml
+https://dirkjanm.io/feed.xml
+https://disrel.com/feed
+https://doubleagent.net/rss/
+https://dr4k0nia.github.io/feed
+https://dustri.org/b/atom.xml
+https://eaton-works.com/feed.atom
+https://edermi.github.io/index.xml
+https://en.hackndo.com/feed.xml
+https://etenal.me/feed
+https://ethicalchaos.dev/feed/
+https://evanconnelly.github.io/index.xml
+https://evotec.xyz/feed/
+https://fathy.fr/atom.xml
+https://fin3ss3g0d.net/index.php/feed/
+https://francozappa.github.io/index.xml
+https://frereit.de/index.xml
+https://frischkorn-nicholas.medium.com/feed
+https://frycos.github.io/feed.xml
+https://gergelykalman.com/feeds/all.atom.xml
+https://goingbeyondgrep.com/index.xml
+https://goodworkaround.com/feed/
+https://grimmie.net/feed/
+https://h0mbre.github.io/feed.xml
+https://hackcompute.com/rss/
+https://hacktodef.com/rss.xml
+https://haggis-m.medium.com/feed
+https://hausec.com/feed/
+https://haxx.in/index.xml
+https://her0ness.github.io/feed.xml
+https://icyguider.github.io/feed.xml
+https://ii4gsp.github.io/atom.xml
+https://imlzq.com/feed.xml
+https://ipslav.github.io/feed.xml
+https://itm4n.github.io/feed
+https://jackson-t.com/index.xml
+https://jakewnuk.com/index.xml
+https://jasonppy.github.io/feed
+https://jdomeracki.github.io/atom.xml
+https://jfmeee.hashnode.dev/rss.xml
+https://jhalon.github.io/feed.xml
+https://jhftss.github.io/feed.xml
+https://jub0bs.com/index.xml
+https://kentindell.github.io/feed.xml
+https://khronokernel.com/feed.xml
+https://luemmelsec.github.io/feed.xml
+https://m365internals.com/feed/
+https://m417z.com/feed.xml
+https://m4lwhere.medium.com/feed
+https://malacupa.com/atom.xml
+https://malicious.link/posts/index.xml
+https://malwaremaloney.blogspot.com/feeds/posts/default
+https://malwaretech.com/feed
+https://mattfrisbie.substack.com/feed
+https://mayfly277.github.io/feed
+https://medium.com/@0xcc00/feed
+https://medium.com/@bobbyrsec/feed
+https://medium.com/@byq/feed
+https://medium.com/@cy1337/feed
+https://medium.com/@fakasler/feed
+https://medium.com/feed/@kostas-ts
+https://medium.com/@flytechoriginal/feed
+https://medium.com/@frycos/feed
+https://medium.com/@matterpreter/feed
+https://medium.com/@MorattiSec/feed
+https://medium.com/@sam0-0/feed
+https://medium.com/@soufianehabti/feed
+https://medium.com/@TalBeerySec/feed
+https://medium.com/@tamirye94/feed
+https://medium.com/@xploiterd/feed
+https://memorycorruption.net/index.xml
+https://mgeeky.tech/feed/
+https://mikko-kenttala.medium.com/feed
+https://mjg59.dreamwidth.org/data/rss
+https://modexp.wordpress.com/feed/
+https://mrbruh.com/index.xml
+https://muirey03.blogspot.com/feeds/posts/default
+https://n1ght-w0lf.github.io/feed.xml
+https://n4r1b.com/index.xml
+https://nasbench.medium.com/feed
+https://neilmadden.blog/feed/
+https://nickb.website/feed.xml
+https://nicolasuter.medium.com/feed
+https://observationsinsecurity.com/feed/
+https://offensivedefence.co.uk/index.xml
+https://palant.info/rss.xml
+https://pascscha.ch/weblog/rss/
+https://pentestlab.blog/feed/
+https://peterjson.medium.com/feed
+https://pgj11.com/feed.xml
+https://philkeeble.com/feed.xml
+https://plowsec.github.io/atom
+https://poppopret.org/feed/
+https://pwning.tech/rss/
+https://r00tkitsmm.github.io/feed.xml
+https://raesene.github.io/feed.xml
+https://rastamouse.me/rss/
+https://rbf.dev/feed.xml
+https://redteaming.co.uk/feed/
+https://research.openanalysis.net/feed.xml
+https://revers.engineering/feed/
+https://revflash.medium.com/feed
+https://rezaduty-1685945445294.hashnode.dev/rss.xml
+https://riccardoancarani.github.io/feed.xml
+https://rootsecdev.medium.com/feed
+https://s1ckb017.github.io/feed.xml
+https://s3cur3th1ssh1t.github.io/feed.xml
+https://sabotagesec.com/feed/
+https://samcurry.net/api/feed.rss
+https://scorpiosoftware.net/feed/
+https://securitymaven.medium.com/feed
+https://sh3llsp4wn.github.io/feed
+https://shellsharks.com/feeds/all-feed.xml
+https://shells.systems/feed/
+https://shenaniganslabs.io/feed
+https://shorsec.io/feed/
+https://simondotsh.com/feed.xml
+https://skelsec.medium.com/feed
+https://skii.dev/rss/
+https://skr1x.github.io/feed.xml
+https://sockpuppets.medium.com/feed
+https://spaceraccoon.dev/feed.xml
+https://srcincite.io/feed
+https://srd.cx/feed/
+https://summoning.team/index.xml
+https://syfuhs.net/feed/atom/
+https://taggart-tech.com/atom.xml
+https://tastypepperoni.medium.com/feed
+https://thalpius.com/feed/
+https://thecontractor.io/rss/
+https://the-deniss.github.io/feed.xml
+https://theevilbit.github.io/index.xml
+https://therealunicornsecurity.github.io/feed.xml
+https://thievi.sh/index.xml
+https://trevorsaudi.com/posts/index.xml
+https://universalshards.com/feed
+https://v3ded.github.io/feed.xml
+https://vanmieghem.io/feed.xml
+https://vollragm.github.io/feed
+https://whereisk0shl.top/feed
+https://whynotsecurity.com/feed.xml
+https://wojciechregula.blog/rss.xml
+https://worthdoingbadly.com/feed.xml
+https://www.accidentalrebel.com/feeds/all.atom.xml
+https://www.antitree.com/index.xml
+https://www.da.vidbuchanan.co.uk/blog/rss.xml
+https://www.evilsocket.net/atom.xml
+
+# ==== Essays, commentary and mixed-topic personal blogs (8) ===========
+http://feeds.feedburner.com/blogspot/ofozM
+https://computer.rip/rss.xml
+https://driesdepoorter.be/feed/
+https://git.culbertreport.com/feed
+https://lcamtuf.substack.com/feed
+https://maia.crimew.gay/feed.xml
+https://neil.computer/rss/
+https://pluralistic.net/feed/
+
+# ==== From my bookmarks: individual blogs (14) ========================
+https://www.schneier.com/feed/  # Bruce Schneier
+https://www.skullsecurity.org/feed  # Ron Bowes
+https://thecybershelf.substack.com/feed  # Ben Techmeier, The Cyber Shelf
+https://exploitreversing.com/feed/  # Alexandre Borges, exploit dev and RE
+https://agrohacksstuff.io/feed.xml  # Agr0 Hacks Stuff
+https://www.anshuman.ai/api/rss  # Anshuman Bhartiya, AI and security engineering
+https://grahamhelton.com/rss.xml  # Graham Helton (whose feed list seeded this digest)
+https://corelab.tech/rss/  # Core Lab, self-hosting and homelab
+https://medium.com/feed/@dub-flow  # Florian Walter, CVE hunting and secure code review
+# Quiet lately (last post shown); kept so new posts are caught if they resume
+https://r1ru.github.io/rss.xml  # r1ru, Linux kernel exploitation (Apr 2025)
+https://ret2rop.blogspot.com/feeds/posts/default  # Ret to Rop, binary exploitation (Feb 2025)
+https://masterccc.github.io/index.xml  # Master 0xCcC (May 2023)
+https://m101.github.io/feed.xml  # Binary World for Binary People (2020)
+https://azeria-labs.com/feed/  # Maria Markstedter, ARM exploitation (2019)

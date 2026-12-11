@@ -2,7 +2,7 @@
 title: "FBI Disrupts NetNut Residential Proxy Network and Popa Botnet"
 date: 2026-07-02 19:27:33 +0000
 section: feed
-tags: [botnet, takedown, android]
+tags: [malware, policy, mobile]
 severity: high
 must_know: false
 sources:

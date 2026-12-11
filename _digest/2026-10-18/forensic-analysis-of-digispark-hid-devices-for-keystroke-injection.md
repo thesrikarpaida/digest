@@ -2,7 +2,7 @@
 title: "Forensic Analysis of Digispark HID Devices for Keystroke Injection"
 date: 2026-10-16 19:50:34 +0000
 section: deep-dives
-tags: [forensics, hid-attack, physical-security, malware]
+tags: [dfir, malware]
 severity: high
 must_know: false
 sources:

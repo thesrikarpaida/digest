@@ -2,7 +2,7 @@
 title: "Off Guard: Breaking LiteLLM from Authentication Bypass to Cloud Compromise"
 date: 2026-09-09 16:06:00 +0000
 section: deep-dives
-tags: [ai, cloud-security, authentication-bypass, rce]
+tags: [ai-security, cloud, vulnerability]
 severity: critical
 must_know: false
 sources:

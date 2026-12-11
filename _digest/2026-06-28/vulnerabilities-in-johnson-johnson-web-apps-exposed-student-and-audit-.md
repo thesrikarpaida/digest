@@ -2,7 +2,7 @@
 title: "Vulnerabilities in Johnson & Johnson Web Apps Exposed Student and Audit Data"
 date: 2026-06-24 16:11:49 +0000
 section: feed
-tags: [breach, web-vulnerability, data-exposure, healthcare]
+tags: [data-breach, web]
 severity: high
 must_know: false
 sources:

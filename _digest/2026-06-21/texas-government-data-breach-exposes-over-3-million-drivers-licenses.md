@@ -2,7 +2,7 @@
 title: "Texas Government Data Breach Exposes Over 3 Million Driver’s Licenses"
 date: 2026-06-19 16:12:41 +0000
 section: feed
-tags: [data-breach, texas-government, driver-licenses, third-party-risk]
+tags: [data-breach]
 severity: high
 must_know: false
 sources:

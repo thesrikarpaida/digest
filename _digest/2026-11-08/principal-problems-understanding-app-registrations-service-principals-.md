@@ -2,7 +2,7 @@
 title: "Principal Problems: Understanding App Registrations, Service Principals, and Multi-Tenant App Risks"
 date: 2026-11-06 17:00:00 +0000
 section: deep-dives
-tags: [azure-ad, cloud-security, identity-management, credential-theft]
+tags: [cloud, identity]
 severity: medium
 must_know: false
 sources:

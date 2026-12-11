@@ -2,7 +2,7 @@
 title: "Android 17 Advanced Protection Locks Accessibility Services to Verified Tools"
 date: 2026-10-02 08:01:30 +0000
 section: feed
-tags: [android, mobile-security, google, malware]
+tags: [mobile, malware]
 severity: medium
 must_know: false
 sources:

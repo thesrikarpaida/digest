@@ -2,7 +2,7 @@
 title: "GnuPG Warns of Critical GPGME Flaw Exposing Application Data"
 date: 2026-11-21 11:05:53 +0000
 section: feed
-tags: [gnupg, gpgme, vulnerability, data-theft]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

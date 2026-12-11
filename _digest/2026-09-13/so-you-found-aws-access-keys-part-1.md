@@ -2,7 +2,7 @@
 title: "So… You Found AWS Access Keys (Part 1)"
 date: 2026-09-10 04:00:00 +0000
 section: deep-dives
-tags: [aws, cloud-security, red-team, credentials]
+tags: [aws, cloud, red-team]
 severity: medium
 must_know: false
 sources:

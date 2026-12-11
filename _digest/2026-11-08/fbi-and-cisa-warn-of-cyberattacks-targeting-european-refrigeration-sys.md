@@ -2,7 +2,7 @@
 title: "FBI and CISA Warn of Cyberattacks Targeting European Refrigeration Systems"
 date: 2026-11-06 21:15:09 +0000
 section: feed
-tags: [ics, ot, critical-infrastructure, supply-chain]
+tags: [ics-ot, supply-chain]
 severity: high
 must_know: true
 sources:

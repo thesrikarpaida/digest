@@ -2,7 +2,7 @@
 title: "Barracuda Email Security Gateway Flaws Allow Pre-Auth Remote Root Access"
 date: 2026-11-06 05:39:10 +0000
 section: deep-dives
-tags: [rce, barracuda, email-security, zero-day]
+tags: [vulnerability, zero-day]
 severity: critical
 must_know: false
 sources:

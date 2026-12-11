@@ -2,7 +2,7 @@
 title: "Cisco Zero-Day in ISE Allows Unauthenticated RCE (CVSS 10.0)"
 date: 2026-09-18 19:26:47 +0000
 section: feed
-tags: [cisco, zero-day, rce, authentication-bypass]
+tags: [network, zero-day, vulnerability]
 severity: critical
 must_know: true
 sources:

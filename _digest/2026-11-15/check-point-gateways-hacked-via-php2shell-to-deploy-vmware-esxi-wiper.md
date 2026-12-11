@@ -2,7 +2,7 @@
 title: "Check Point Gateways Hacked via PHP2Shell to Deploy VMware ESXi Wiper"
 date: 2026-11-13 16:21:43 +0000
 section: feed
-tags: [check-point, php2shell, esxi, wiper-malware]
+tags: [network, malware]
 severity: critical
 must_know: false
 sources:

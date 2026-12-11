@@ -2,7 +2,7 @@
 title: "Woolworths Data Breach Exposes Personal Data of Up to 14 Million Australians"
 date: 2026-12-04 08:38:40 +0000
 section: feed
-tags: [data-breach, retail, australia, privacy]
+tags: [data-breach, privacy]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Malicious Webpage Could Hijack Meta Muse and Access Private Chats"
 date: 2026-11-21 11:53:07 +0000
 section: feed
-tags: [meta, ai, privacy, web-security]
+tags: [ai-security, privacy, web]
 severity: high
 must_know: false
 sources:

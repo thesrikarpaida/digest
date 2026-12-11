@@ -2,7 +2,7 @@
 title: "Zombie Card Attack Revives Expired Visa Cards for Contactless Payments"
 date: 2026-08-20 12:01:24 +0000
 section: feed
-tags: [payment-systems, nfc, visa, contactless-payments]
+tags: []
 severity: high
 must_know: false
 sources:

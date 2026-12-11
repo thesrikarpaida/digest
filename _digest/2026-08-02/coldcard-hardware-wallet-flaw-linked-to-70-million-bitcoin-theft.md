@@ -2,7 +2,7 @@
 title: "Coldcard Hardware Wallet Flaw Linked to $70 Million Bitcoin Theft"
 date: 2026-08-01 17:17:22 +0000
 section: feed
-tags: [hardware-wallet, bitcoin, vulnerability, theft]
+tags: [hardware, cybercrime, vulnerability]
 severity: critical
 must_know: true
 sources:

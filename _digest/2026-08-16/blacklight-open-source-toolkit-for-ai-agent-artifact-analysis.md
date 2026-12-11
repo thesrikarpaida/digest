@@ -2,7 +2,7 @@
 title: "Blacklight: Open-Source Toolkit for AI Agent Artifact Analysis"
 date: 2026-08-12 16:00:00 +0000
 section: deep-dives
-tags: [ai, security-tooling, endpoint-security, research]
+tags: [ai-security, tooling, detection]
 severity: medium
 must_know: false
 sources:

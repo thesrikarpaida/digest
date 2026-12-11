@@ -2,7 +2,7 @@
 title: "Microsoft Warns of Photo ZIP Phishing Campaign Targeting Hotels with Node.js Implant"
 date: 2026-06-26 09:27:12 +0000
 section: feed
-tags: [phishing, malware, hospitality, threat-actor]
+tags: [phishing, malware, threat-intel]
 severity: medium
 must_know: false
 sources:

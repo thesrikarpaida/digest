@@ -2,7 +2,7 @@
 title: "Novinarya: Android Stealer Hides Live C2 in Shop Bio for Evasion"
 date: 2026-10-08 00:00:00 +0000
 section: feed
-tags: [android, malware, c2, evasion]
+tags: [mobile, malware, red-team]
 severity: high
 must_know: false
 sources:

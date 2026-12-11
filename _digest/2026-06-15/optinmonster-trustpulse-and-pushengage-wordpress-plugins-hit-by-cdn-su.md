@@ -2,7 +2,7 @@
 title: "OptinMonster, TrustPulse, and PushEngage WordPress Plugins Hit by CDN Supply-Chain Attack"
 date: 2026-06-15 17:37:07 +0000
 section: feed
-tags: [wordpress, supply-chain, cdn, plugin-vulnerability]
+tags: [web, supply-chain, network]
 severity: critical
 must_know: false
 sources:

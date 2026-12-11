@@ -2,7 +2,7 @@
 title: "Microsoft Patches Critical Entra ID Flaw (CVSS 10.0)"
 date: 2026-08-21 06:06:11 +0000
 section: feed
-tags: [microsoft, entra-id, rce, vulnerability]
+tags: [identity, vulnerability]
 severity: critical
 must_know: true
 sources:

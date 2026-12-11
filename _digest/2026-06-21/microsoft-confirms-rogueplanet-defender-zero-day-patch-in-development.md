@@ -2,7 +2,7 @@
 title: "Microsoft Confirms RoguePlanet Defender Zero-Day, Patch in Development"
 date: 2026-06-17 17:36:28 +0000
 section: feed
-tags: [microsoft-defender, zero-day, privilege-escalation, cve]
+tags: [detection, zero-day, vulnerability]
 severity: high
 must_know: false
 sources:

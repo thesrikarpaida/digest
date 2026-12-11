@@ -2,7 +2,7 @@
 title: "19 Chrome and Edge Extensions Found Stealing Wallets and Draining Crypto"
 date: 2026-08-28 15:27:26 +0000
 section: feed
-tags: [malware, cryptocurrency, browser-extension, phishing]
+tags: [malware, cybercrime, web]
 severity: high
 must_know: false
 sources:

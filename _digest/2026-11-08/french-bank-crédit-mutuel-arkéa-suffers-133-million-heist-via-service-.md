@@ -2,7 +2,7 @@
 title: "French Bank Crédit Mutuel Arkéa Suffers $133 Million Heist via Service Provider"
 date: 2026-11-07 15:25:35 +0000
 section: feed
-tags: [breach, financial, supply-chain, banking]
+tags: [data-breach, supply-chain]
 severity: critical
 must_know: true
 sources:

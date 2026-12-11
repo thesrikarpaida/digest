@@ -2,7 +2,7 @@
 title: "Critical GitLab RCE Affects All Versions Since 2014"
 date: 2026-10-21 18:57:34 +0000
 section: feed
-tags: [gitlab, rce, vulnerability]
+tags: [supply-chain, vulnerability]
 severity: critical
 must_know: true
 sources:

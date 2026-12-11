@@ -2,7 +2,7 @@
 title: "Device Code Phishing Emerges as Fastest-Growing Threat of 2026"
 date: 2026-07-31 11:24:59 +0000
 section: feed
-tags: [phishing, oauth, identity-theft, access-tokens]
+tags: [phishing, identity, cybercrime]
 severity: high
 must_know: false
 sources:

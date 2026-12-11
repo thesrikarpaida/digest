@@ -1,0 +1,91 @@
+# skill-building.txt: 77 feeds
+# How it works / how to do it, from company, lab and research-team blogs:
+# technique research, exploit and vuln write-ups, tooling and tutorials.
+# Read by the SKILL BUILDING stream of build_digest.py. Personal blogs live
+# in people.txt instead, so each feed belongs to exactly one section.
+#
+# Within each section, feeds that are also in feeds-core.txt come first,
+# under a CORE comment.
+
+# ==== Company, lab and team research blogs (75) =======================
+# CORE
+https://googleprojectzero.blogspot.com/feeds/posts/default
+https://blog.projectdiscovery.io/rss/
+https://portswigger.net/research/rss
+https://labs.watchtowr.com/rss/
+https://blog.trailofbits.com/feed/
+https://blog.isosceles.com/rss/
+https://www.blackhillsinfosec.com/feed/
+https://trustedsec.com/feed.rss
+https://posts.specterops.io/feed
+https://www.mdsec.co.uk/feed/
+# EXTENDED
+https://ackee.xyz/blog/feed/
+https://alephsecurity.com/feed.xml
+https://androidoffsec.withgoogle.com/index.xml
+https://appsec.guide/index.xml
+https://blackwinghq.com/index.xml
+https://blog.badsectorlabs.com/feeds/all.atom.xml
+https://blog.delivr.to/feed
+https://blog.dfsec.com/feed.xml
+https://blog.doyensec.com/atom.xml
+https://blog.exodusintel.com/feed/
+https://blog.foxio.io/feed
+https://blog.fox-it.com/feed/
+https://blog.impalabs.com/feed.xml
+https://blog.includesecurity.com/feed/
+https://blog.neuvik.com/feed
+https://blog.nviso.eu/feed/
+https://blog.openthreatresearch.com/rss/
+https://blog.pwnedlabs.io/rss.xml
+https://blog.quarkslab.com/feeds/all.atom.xml
+https://blog.ret2.io/feed.xml
+https://blog.reveng.ai/rss/
+https://blog.scrt.ch/feed/
+https://blog.stratumsecurity.com/rss/
+https://blog.syss.com/feed
+https://blog.thc.org/rss.xml
+https://blog.theori.io/feed
+https://blog.thinkst.com/feed
+https://certitude.consulting/blog/en/feed/
+https://code-white.com/index.xml
+https://comsec.ethz.ch/feed/
+https://detect.fyi/feed
+https://doar-e.github.io/feeds/atom.xml
+https://engineering.avast.io/feed/
+https://falconforce.nl/feed/
+https://fortbridge.co.uk/feed/
+https://gosecure.ai/feed/
+https://hackingthe.cloud/feed_rss_created.xml
+https://labs.nettitude.com/feed/
+https://medium.com/@airlockdigital/feed
+https://medium.com/@enki-techblog/feed
+https://medium.com/@mitrecaldera/feed
+https://neodyme.io/rss.xml
+https://objective-see.org/rss
+https://offsec.almond.consulting/feeds/all.atom.xml
+https://pagedout.institute/atom.xml
+https://positive.security/blog/rss.xml
+https://projectblack.io/blog/rss/
+https://redhuntlabs.com/feed/
+https://research.aurainfosec.io/index.xml
+https://research.ifcr.dk/feed
+https://rhinosecuritylabs.com/feed/
+https://rift.stacktitan.com/rss/
+https://rtx.meta.security/feed.xml
+https://sec.okta.com/rss.xml
+https://secret.club/feed.xml
+https://sensepost.com/rss.xml
+https://specterops.io/feed/
+https://starlabs.sg/index.xml
+https://tierzerosecurity.co.nz/feed.xml
+https://whiteknightlabs.com/feed/
+https://www.0ffset.net/feed/
+https://www.3nailsinfosec.com/blog-feed.xml
+https://www.outflank.nl/feed/
+https://www.praetorian.com/feed/
+https://www.sonarsource.com/blog/rss.xml
+
+# ==== From my bookmarks: labs and hands-on platforms (2) ==============
+https://www.labs.greynoise.io/grimoire/index.xml  # GreyNoise Labs research
+https://labs.iximiuz.com/feed.rss  # iximiuz Labs: Linux, containers, networking tutorials and challenges

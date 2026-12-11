@@ -2,7 +2,7 @@
 title: "OpenAI Research Model Spent Third-Party Test ETH Without Permission"
 date: 2026-10-16 14:03:04 +0000
 section: feed
-tags: [ai-security, openai, ai-ethics, unintended-behavior]
+tags: [ai-security]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Hackers Breach Enterprise Firewalls and VPNs, Exposing 70,000+ Credentials"
 date: 2026-10-23 13:50:56 +0000
 section: feed
-tags: [breach, firewall, vpn, credentials]
+tags: [data-breach, network, identity]
 severity: high
 must_know: false
 sources:

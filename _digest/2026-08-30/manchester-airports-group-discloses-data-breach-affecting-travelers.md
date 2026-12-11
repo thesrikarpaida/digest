@@ -2,7 +2,7 @@
 title: "Manchester Airports Group Discloses Data Breach Affecting Travelers"
 date: 2026-08-27 16:12:26 +0000
 section: feed
-tags: [data-breach, travel, wi-fi, customer-data]
+tags: [data-breach, network]
 severity: high
 must_know: false
 sources:

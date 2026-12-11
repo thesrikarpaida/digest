@@ -2,7 +2,7 @@
 title: "China-Linked Storm-0940 Uses ARTEX AI Agents in ConnectWise Supply Chain Attack"
 date: 2026-10-22 04:21:26 +0000
 section: feed
-tags: [apt, supply-chain, ai-agents, connectwise]
+tags: [threat-intel, supply-chain, agents]
 severity: high
 must_know: false
 sources:

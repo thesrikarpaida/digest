@@ -2,7 +2,7 @@
 title: "Quest Diagnostics Confirms Data Breach Exposing Patient Records"
 date: 2026-10-23 16:40:07 +0000
 section: feed
-tags: [data-breach, healthcare, patient-data, quest-diagnostics]
+tags: [data-breach, ics-ot]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Token Analysis and Tracking System (TATS) for OAuth Tokens"
 date: 2026-09-08 17:30:00 +0000
 section: deep-dives
-tags: [oauth, identity, tooling, microsoft]
+tags: [identity, tooling]
 severity: low
 must_know: false
 sources:

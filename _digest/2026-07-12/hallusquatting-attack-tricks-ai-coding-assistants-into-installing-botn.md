@@ -2,7 +2,7 @@
 title: "HalluSquatting Attack Tricks AI Coding Assistants into Installing Botnet Malware"
 date: 2026-07-08 15:07:24 +0000
 section: feed
-tags: [ai-security, supply-chain, malware, botnet]
+tags: [ai-security, supply-chain, malware]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Authenticated RCE"
 date: 2026-11-13 16:53:08 +0000
 section: feed
-tags: [postgresql, rce, vulnerability, patch]
+tags: [vulnerability]
 severity: critical
 must_know: true
 sources:

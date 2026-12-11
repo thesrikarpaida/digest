@@ -2,7 +2,7 @@
 title: "Fake ChatGPT and Claude Apps Deliver Crypto Miners via Signed Executables"
 date: 2026-10-29 15:20:29 +0000
 section: feed
-tags: [malware, cryptominer, ai, phishing]
+tags: [malware, cybercrime, ai-security]
 severity: high
 must_know: false
 sources:

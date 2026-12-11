@@ -2,7 +2,7 @@
 title: "WHMCS SQL Injection Exposes Customer Data and Admin Hashes"
 date: 2026-11-24 10:44:49 +0000
 section: feed
-tags: [whmcs, sql-injection, data-breach, unauthenticated]
+tags: [vulnerability, web, data-breach]
 severity: critical
 must_know: false
 sources:

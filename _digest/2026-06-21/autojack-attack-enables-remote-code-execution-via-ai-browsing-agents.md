@@ -2,7 +2,7 @@
 title: "AutoJack Attack Enables Remote Code Execution via AI Browsing Agents"
 date: 2026-06-19 15:30:47 +0000
 section: feed
-tags: [ai, rce, web-exploit, microsoft]
+tags: [ai-security, vulnerability]
 severity: high
 must_know: false
 sources:

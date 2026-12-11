@@ -2,7 +2,7 @@
 title: "OWASP Top 10 for LLM Applications: A Testing Guide"
 date: 2026-06-21 14:03:59 +0000
 section: deep-dives
-tags: [owasp, llm, pentesting, ai-security]
+tags: [llm, pentest, ai-security]
 severity: medium
 must_know: false
 sources:

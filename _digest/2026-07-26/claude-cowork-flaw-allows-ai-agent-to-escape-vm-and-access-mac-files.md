@@ -2,7 +2,7 @@
 title: "Claude Cowork Flaw Allows AI Agent to Escape VM and Access Mac Files"
 date: 2026-07-23 13:27:59 +0000
 section: feed
-tags: [ai-security, sandbox-escape, vulnerability]
+tags: [ai-security, vulnerability]
 severity: high
 must_know: false
 sources:

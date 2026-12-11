@@ -2,7 +2,7 @@
 title: "NGINX Fixes Five Flaws, Including Potential RCE and TLS Bypass"
 date: 2026-10-15 12:58:05 +0000
 section: feed
-tags: [nginx, vulnerability, rce, tls]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

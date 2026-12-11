@@ -2,7 +2,7 @@
 title: "New QPACK Flaws Can Crash HTTP/3 Servers and Trigger Memory Amplification"
 date: 2026-10-22 06:38:31 +0000
 section: feed
-tags: [http3, qpack, dos, memory-amplification]
+tags: [network, vulnerability]
 severity: high
 must_know: false
 sources:

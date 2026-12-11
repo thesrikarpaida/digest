@@ -2,7 +2,7 @@
 title: "Nippon Columbia Data Breach Exposes 8.6 Million Karaoke Fan Records"
 date: 2026-10-11 14:23:46 +0000
 section: feed
-tags: [data-breach, malware, supply-chain, japan]
+tags: [data-breach, malware, supply-chain]
 severity: critical
 must_know: true
 sources:

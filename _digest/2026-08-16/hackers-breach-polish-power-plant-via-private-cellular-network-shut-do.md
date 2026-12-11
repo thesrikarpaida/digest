@@ -2,7 +2,7 @@
 title: "Hackers Breach Polish Power Plant via Private Cellular Network, Shut Down Turbine"
 date: 2026-08-11 06:55:45 +0000
 section: feed
-tags: [critical-infrastructure, ot, breach, cellular-network]
+tags: [ics-ot, data-breach]
 severity: critical
 must_know: false
 sources:

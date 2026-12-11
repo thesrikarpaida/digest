@@ -2,7 +2,7 @@
 title: "Unmasking SCCM Application Execution for Stealthier Detections"
 date: 2026-09-10 16:00:00 +0000
 section: deep-dives
-tags: [sccm, detection, red-team, endpoint-security]
+tags: [detection, red-team]
 severity: medium
 must_know: false
 sources:

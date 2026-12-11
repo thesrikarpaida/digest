@@ -2,7 +2,7 @@
 title: "BAE Systems Cyberattack Disrupts US Federal Court Operations"
 date: 2026-10-16 07:37:35 +0000
 section: feed
-tags: [supply-chain, government, cyberattack, bae-systems]
+tags: [supply-chain, policy]
 severity: high
 must_know: false
 sources:

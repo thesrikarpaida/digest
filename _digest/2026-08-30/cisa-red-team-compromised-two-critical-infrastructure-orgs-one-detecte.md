@@ -2,7 +2,7 @@
 title: "CISA Red Team Compromised Two Critical Infrastructure Orgs; One Detected Nothing"
 date: 2026-08-26 13:07:02 +0000
 section: feed
-tags: [red-team, critical-infrastructure, detection, cisa]
+tags: [red-team, ics-ot, detection]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "AI-Powered Espionage Campaign Targets Government Linux Infrastructure"
 date: 2026-10-15 22:00:09 +0000
 section: feed
-tags: [ai-threats, espionage, linux, government]
+tags: [ai-security, threat-intel, linux]
 severity: high
 must_know: false
 sources:

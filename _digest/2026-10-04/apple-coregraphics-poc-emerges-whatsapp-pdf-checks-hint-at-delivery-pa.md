@@ -2,7 +2,7 @@
 title: "Apple CoreGraphics PoC Emerges, WhatsApp PDF Checks Hint at Delivery Path"
 date: 2026-10-01 05:54:41 +0000
 section: feed
-tags: [apple, cve, poc, ios]
+tags: [vulnerability, mobile]
 severity: high
 must_know: false
 sources:

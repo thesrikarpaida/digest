@@ -2,7 +2,7 @@
 title: "Q-Dir and DesktopOK Utilities Compromised to Deliver Python RAT"
 date: 2026-11-28 15:32:49 +0000
 section: feed
-tags: [supply-chain, malware, python-rat, windows]
+tags: [supply-chain, malware, windows]
 severity: high
 must_know: true
 sources:

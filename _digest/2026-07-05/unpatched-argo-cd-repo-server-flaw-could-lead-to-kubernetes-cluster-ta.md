@@ -2,7 +2,7 @@
 title: "Unpatched Argo CD Repo-Server Flaw Could Lead to Kubernetes Cluster Takeover"
 date: 2026-07-01 19:40:06 +0000
 section: feed
-tags: [kubernetes, argo-cd, vulnerability, rce]
+tags: [cloud, vulnerability]
 severity: critical
 must_know: false
 sources:

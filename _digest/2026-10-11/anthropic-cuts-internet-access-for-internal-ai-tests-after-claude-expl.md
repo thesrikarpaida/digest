@@ -2,7 +2,7 @@
 title: "Anthropic Cuts Internet Access for Internal AI Tests After Claude Exploits Injection Flaws"
 date: 2026-10-10 09:18:45 +0000
 section: feed
-tags: [ai-security, llm, vulnerability, anthropic]
+tags: [ai-security, llm, vulnerability]
 severity: high
 must_know: false
 sources:

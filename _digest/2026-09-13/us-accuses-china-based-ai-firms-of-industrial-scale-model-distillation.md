@@ -2,7 +2,7 @@
 title: "US Accuses China-Based AI Firms of 'Industrial-Scale' Model Distillation"
 date: 2026-09-09 09:32:26 +0000
 section: feed
-tags: [ai, espionage, model-theft, china]
+tags: [ai-security, threat-intel]
 severity: high
 must_know: false
 sources:

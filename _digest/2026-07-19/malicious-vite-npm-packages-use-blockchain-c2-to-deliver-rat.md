@@ -2,7 +2,7 @@
 title: "Malicious Vite npm Packages Use Blockchain C2 to Deliver RAT"
 date: 2026-07-17 18:54:51 +0000
 section: feed
-tags: [supply-chain, npm, malware, blockchain]
+tags: [supply-chain, malware, cybercrime]
 severity: high
 must_know: false
 sources:

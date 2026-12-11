@@ -2,7 +2,7 @@
 title: "Chinese Threat Actors Target Central Asian Governments with OctLurk and SilkLurk"
 date: 2026-07-31 18:52:04 +0000
 section: feed
-tags: [apt, cyber-espionage, malware, central-asia]
+tags: [threat-intel, malware]
 severity: high
 must_know: false
 sources:

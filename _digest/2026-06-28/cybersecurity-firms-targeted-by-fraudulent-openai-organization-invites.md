@@ -2,7 +2,7 @@
 title: "Cybersecurity Firms Targeted by Fraudulent OpenAI Organization Invites"
 date: 2026-06-26 17:49:07 +0000
 section: feed
-tags: [phishing, social-engineering, openai, ai-security]
+tags: [phishing, ai-security]
 severity: medium
 must_know: false
 sources:

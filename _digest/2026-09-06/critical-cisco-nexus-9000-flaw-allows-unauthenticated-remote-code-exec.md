@@ -2,7 +2,7 @@
 title: "Critical Cisco Nexus 9000 Flaw Allows Unauthenticated Remote Code Execution"
 date: 2026-09-03 15:52:07 +0000
 section: feed
-tags: [cisco, nexus, rce, network-device]
+tags: [network, vulnerability]
 severity: critical
 must_know: false
 sources:

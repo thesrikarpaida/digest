@@ -2,7 +2,7 @@
 title: "OpenAI Disrupts Reasoning Extraction Campaign Linked to Moonshot AI Associates"
 date: 2026-10-01 10:42:36 +0000
 section: feed
-tags: [ai, openai, espionage, intellectual-property]
+tags: [ai-security, threat-intel]
 severity: high
 must_know: false
 sources:

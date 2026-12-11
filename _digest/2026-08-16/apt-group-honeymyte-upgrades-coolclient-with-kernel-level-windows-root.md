@@ -2,7 +2,7 @@
 title: "APT Group HoneyMyte Upgrades CoolClient with Kernel-Level Windows Rootkit"
 date: 2026-08-14 09:00:14 +0000
 section: feed
-tags: [apt, rootkit, malware, windows]
+tags: [threat-intel, malware, windows]
 severity: high
 must_know: false
 sources:

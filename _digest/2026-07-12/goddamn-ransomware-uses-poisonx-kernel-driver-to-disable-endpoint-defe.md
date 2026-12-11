@@ -2,7 +2,7 @@
 title: "GodDamn Ransomware Uses PoisonX Kernel Driver to Disable Endpoint Defenses"
 date: 2026-07-09 10:43:09 +0000
 section: feed
-tags: [ransomware, malware, byovd, endpoint-security]
+tags: [ransomware, malware, detection]
 severity: high
 must_know: false
 sources:

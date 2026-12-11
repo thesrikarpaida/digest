@@ -2,7 +2,7 @@
 title: "Microsoft Patches 398 Flaws, Including a Windows Driver Zero-Day Under Active Attack"
 date: 2026-08-11 20:10:55 +0000
 section: feed
-tags: [microsoft, patch-tuesday, zero-day, privilege-escalation]
+tags: [vulnerability, windows, zero-day]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "Frida 17.16.1 Released with Darwin-Focused Bug Fixes"
 date: 2026-07-18 11:30:39 +0000
 section: feed
-tags: [frida, tooling, bug-fix, macos]
+tags: [mobile, reverse-engineering, tooling]
 severity: medium
 must_know: false
 sources:

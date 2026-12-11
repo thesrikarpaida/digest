@@ -2,7 +2,7 @@
 title: "WordPress RCE Flaw Sees Nearly 63,000 Attack Attempts in 24 Hours"
 date: 2026-10-30 14:10:37 +0000
 section: feed
-tags: [wordpress, rce, vulnerability, exploitation]
+tags: [web, vulnerability]
 severity: high
 must_know: false
 sources:

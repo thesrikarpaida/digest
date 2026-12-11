@@ -2,7 +2,7 @@
 title: "The Com Affiliate Group Uses Vishing and Cloud Data Theft in Campaigns"
 date: 2026-11-20 22:00:25 +0000
 section: feed
-tags: [threat-actor, vishing, cloud-security, extortion]
+tags: [threat-intel, phishing, cloud]
 severity: high
 must_know: false
 sources:

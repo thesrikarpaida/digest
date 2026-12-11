@@ -2,7 +2,7 @@
 title: "ConnectWise Cloud Backup Compromised, Leading to Microsoft 365 Tenant Breaches"
 date: 2026-10-18 08:23:02 +0000
 section: feed
-tags: [supply-chain, breach, microsoft-365, msp]
+tags: [supply-chain, data-breach, identity]
 severity: critical
 must_know: true
 sources:

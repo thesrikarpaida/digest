@@ -2,7 +2,7 @@
 title: "GitHub Commit History Exposes Large-Scale Chinese Cyber Espionage Campaign"
 date: 2026-12-04 12:02:04 +0000
 section: feed
-tags: [github, espionage, c2, threat-intel]
+tags: [supply-chain, threat-intel, red-team]
 severity: high
 must_know: false
 sources:

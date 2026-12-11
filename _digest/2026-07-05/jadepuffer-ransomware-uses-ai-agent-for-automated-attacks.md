@@ -2,7 +2,7 @@
 title: "JadePuffer Ransomware Uses AI Agent for Automated Attacks"
 date: 2026-07-04 14:16:38 +0000
 section: feed
-tags: [ransomware, ai, automation]
+tags: [ransomware, ai-security, tooling]
 severity: critical
 must_know: true
 sources:

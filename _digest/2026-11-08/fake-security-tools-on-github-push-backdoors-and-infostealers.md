@@ -2,7 +2,7 @@
 title: "Fake Security Tools on GitHub Push Backdoors and Infostealers"
 date: 2026-11-06 18:46:52 +0000
 section: feed
-tags: [malware, infostealer, github, supply-chain]
+tags: [malware, supply-chain]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Malicious SIM Cards Can Execute Attacker Code on Cellular IoT Devices"
 date: 2026-08-11 12:05:03 +0000
 section: feed
-tags: [iot, sim-card, rce, critical-infrastructure]
+tags: [hardware, vulnerability, ics-ot]
 severity: critical
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Unauthenticated RCE Affects 35 Million ASUS Routers"
 date: 2026-10-22 00:00:00 +0000
 section: feed
-tags: [router, rce, asus, vulnerability]
+tags: [network, vulnerability]
 severity: critical
 must_know: false
 sources:

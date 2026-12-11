@@ -2,7 +2,7 @@
 title: "Groklem Android Banker Rents Grok AI to Read OTPs and Texts"
 date: 2026-11-06 00:00:00 +0000
 section: deep-dives
-tags: [malware, android, banking-trojan, ai]
+tags: [malware, mobile, ai-security]
 severity: high
 must_know: false
 sources:

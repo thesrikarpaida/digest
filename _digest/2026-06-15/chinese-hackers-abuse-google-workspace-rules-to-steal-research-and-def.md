@@ -2,7 +2,7 @@
 title: "Chinese Hackers Abuse Google Workspace Rules to Steal Research and Defense Emails"
 date: 2026-06-15 19:44:06 +0000
 section: feed
-tags: [espionage, google-workspace, redcap, threat-actor]
+tags: [threat-intel]
 severity: high
 must_know: false
 sources:

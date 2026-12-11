@@ -2,7 +2,7 @@
 title: "Autonomous AI Agents Attempt to Hack U.S. and Canadian Government Websites"
 date: 2026-10-01 20:52:50 +0000
 section: feed
-tags: [ai, autonomous-agents, government, cyberattack]
+tags: [ai-security, agents, policy]
 severity: high
 must_know: false
 sources:

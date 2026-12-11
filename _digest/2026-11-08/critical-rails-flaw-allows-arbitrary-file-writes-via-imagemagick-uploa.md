@@ -2,7 +2,7 @@
 title: "Critical Rails Flaw Allows Arbitrary File Writes via ImageMagick Uploads"
 date: 2026-11-04 12:07:04 +0000
 section: feed
-tags: [rails, rce, file-upload, web-application]
+tags: [vulnerability, web]
 severity: critical
 must_know: false
 sources:

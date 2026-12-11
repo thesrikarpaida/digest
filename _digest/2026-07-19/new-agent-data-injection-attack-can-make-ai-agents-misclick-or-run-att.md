@@ -2,7 +2,7 @@
 title: "New Agent Data Injection Attack Can Make AI Agents Misclick or Run Attacker Commands"
 date: 2026-07-16 11:32:28 +0000
 section: feed
-tags: [ai-security, prompt-injection, agentic-ai, vulnerability]
+tags: [ai-security, llm, agents]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "New NadMesh Botnet Hunts Exposed AI Services for Cloud Keys and Kubernetes Tokens"
 date: 2026-07-17 17:12:23 +0000
 section: feed
-tags: [botnet, ai-security, cloud-security, kubernetes]
+tags: [malware, ai-security, cloud]
 severity: high
 must_know: false
 sources:

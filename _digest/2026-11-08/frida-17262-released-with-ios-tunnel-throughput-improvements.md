@@ -2,7 +2,7 @@
 title: "Frida 17.26.2 Released with iOS Tunnel Throughput Improvements"
 date: 2026-11-07 14:45:47 +0000
 section: feed
-tags: [frida, dynamic-analysis, ios, tooling]
+tags: [mobile, reverse-engineering, tooling]
 severity: low
 must_know: false
 sources:

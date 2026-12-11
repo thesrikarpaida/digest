@@ -230,8 +230,10 @@ exclude:
   - "*.config.js"
   - package*.json
 
+# Tag pages are built by _plugins/digest-paginator.rb (the TAGS tab), so they
+# cover digest items too. jekyll-archives only knew about blog posts.
 jekyll-archives:
-  enabled: [tags]
+  enabled: []
   layouts:
     tag: tag
   permalinks:

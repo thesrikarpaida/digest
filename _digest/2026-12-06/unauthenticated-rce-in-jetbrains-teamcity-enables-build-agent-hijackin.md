@@ -2,7 +2,7 @@
 title: "Unauthenticated RCE in JetBrains TeamCity Enables Build Agent Hijacking"
 date: 2026-12-03 06:44:42 +0000
 section: feed
-tags: [jetbrains, cicd, rce, cve]
+tags: [supply-chain, vulnerability]
 severity: critical
 must_know: false
 sources:

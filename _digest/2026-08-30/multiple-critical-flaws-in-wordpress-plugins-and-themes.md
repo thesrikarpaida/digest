@@ -2,7 +2,7 @@
 title: "Multiple Critical Flaws in WordPress Plugins and Themes"
 date: 2026-08-29 16:25:03 +0000
 section: feed
-tags: [wordpress, cve, rce, plugin-vulnerability]
+tags: [web, vulnerability]
 severity: critical
 must_know: true
 sources:

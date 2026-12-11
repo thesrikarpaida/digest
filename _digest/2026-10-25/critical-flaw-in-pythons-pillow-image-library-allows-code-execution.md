@@ -2,7 +2,7 @@
 title: "Critical Flaw in Python's Pillow Image Library Allows Code Execution"
 date: 2026-10-23 09:36:00 +0000
 section: feed
-tags: [python, rce, image-processing, vulnerability]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

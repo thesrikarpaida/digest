@@ -2,7 +2,7 @@
 title: "GitHub Launches npm Firewall to Block Malicious Packages"
 date: 2026-10-29 10:26:33 +0000
 section: feed
-tags: [github, npm, supply-chain, security-tooling]
+tags: [supply-chain, tooling]
 severity: medium
 must_know: false
 sources:

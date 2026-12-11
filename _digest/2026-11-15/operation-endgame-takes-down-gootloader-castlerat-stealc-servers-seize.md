@@ -2,7 +2,7 @@
 title: "Operation Endgame Takes Down Gootloader, CastleRAT, StealC Servers, Seizes 6.4M Logins"
 date: 2026-11-13 10:55:03 +0000
 section: feed
-tags: [malware, law-enforcement, cybercrime, takedown]
+tags: [malware, policy, cybercrime]
 severity: high
 must_know: false
 sources:

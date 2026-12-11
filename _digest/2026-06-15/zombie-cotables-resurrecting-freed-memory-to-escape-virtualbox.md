@@ -2,7 +2,7 @@
 title: "Zombie COTables: Resurrecting Freed Memory to Escape VirtualBox"
 date: 2026-06-15 15:44:54 +0000
 section: deep-dives
-tags: [virtualbox, vulnerability, vm-escape, use-after-free]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

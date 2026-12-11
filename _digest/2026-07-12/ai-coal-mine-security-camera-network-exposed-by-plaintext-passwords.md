@@ -2,7 +2,7 @@
 title: "AI Coal Mine Security Camera Network Exposed by Plaintext Passwords"
 date: 2026-07-08 17:07:38 +0000
 section: feed
-tags: [iot-security, critical-infrastructure, plaintext-passwords, data-breach]
+tags: [hardware, ics-ot, identity]
 severity: critical
 must_know: false
 sources:

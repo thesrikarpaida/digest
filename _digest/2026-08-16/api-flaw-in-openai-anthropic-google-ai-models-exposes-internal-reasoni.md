@@ -2,7 +2,7 @@
 title: "API Flaw in OpenAI, Anthropic, Google AI Models Exposes Internal Reasoning and Secrets"
 date: 2026-08-12 11:47:38 +0000
 section: feed
-tags: [ai, api, data-leak, vulnerability]
+tags: [ai-security, api, data-breach]
 severity: critical
 must_know: false
 sources:

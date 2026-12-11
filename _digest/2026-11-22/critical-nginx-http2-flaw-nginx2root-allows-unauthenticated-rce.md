@@ -2,7 +2,7 @@
 title: "Critical NGINX HTTP/2 Flaw (nginx2root) Allows Unauthenticated RCE"
 date: 2026-11-18 18:31:17 +0000
 section: feed
-tags: [nginx, rce, http2, vulnerability]
+tags: [vulnerability, network]
 severity: critical
 must_know: true
 sources:

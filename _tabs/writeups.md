@@ -1,7 +1,7 @@
 ---
 layout: page
 icon: fas fa-pen-nib
-order: 3
+order: 5
 title: WRITEUPS
 ---
 

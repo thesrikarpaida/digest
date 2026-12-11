@@ -143,6 +143,62 @@ a.digest-item:hover .digest-item__title { color: var(--link-color, #1d7fd6); }
 .sev--medium   { color: #2f7fd1; background: rgba(47, 127, 209, 0.13); }
 .sev--low      { color: #2f9e57; background: rgba(47, 158, 87, 0.13); }
 
+/* Level pills (SKILL BUILDING); same shape as severity, neutral colors */
+.lvl {
+  flex: 0 0 auto;
+  display: inline-block;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  padding: 0.3em 0.5em;
+  border-radius: 0.3rem;
+  border: 1px solid currentColor;
+  white-space: nowrap;
+  transform: translateY(-0.06em);
+}
+.lvl--beginner     { color: #2f9e57; background: rgba(47, 158, 87, 0.10); }
+.lvl--intermediate { color: #8a63d2; background: rgba(138, 99, 210, 0.12); }
+.lvl--advanced     { color: #c2410c; background: rgba(194, 65, 12, 0.10); }
+
+/* Author name in PEOPLE listings and items */
+.digest-item__author { font-weight: 600; }
+.digest-post__author { font-size: 0.78rem; font-weight: 600; opacity: 0.75; }
+
+/* Where an item came from, on lists that mix sections (Top Picks, Tags):
+   "news | vulnerability · linux" */
+.digest-item__section { font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+.digest-item__sep { margin: 0 0.45em; opacity: 0.6; }
+
+/* Topic tag chips (SKILL BUILDING / PEOPLE / TAGS) */
+.digest-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.2rem 0 1rem;
+}
+a.digest-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--main-border-color, rgba(128, 128, 128, 0.3));
+  border-radius: 999px;
+  font-size: 0.72rem;
+  text-decoration: none !important;
+  color: inherit !important;
+  opacity: 0.8;
+  transition: background 0.12s ease, border-color 0.12s ease, opacity 0.12s ease;
+}
+a.digest-tag:hover { opacity: 1; background: rgba(128, 128, 128, 0.08); }
+a.digest-tag--active {
+  opacity: 1;
+  font-weight: 600;
+  border-color: var(--link-color, #1d7fd6);
+  color: var(--link-color, #1d7fd6) !important;
+}
+.digest-tag__count { font-size: 0.62rem; opacity: 0.55; }
+
 /* Deep Dives cards */
 .digest--cards { display: grid; gap: 0.8rem; margin-top: 0.4rem; }
 a.digest-card {

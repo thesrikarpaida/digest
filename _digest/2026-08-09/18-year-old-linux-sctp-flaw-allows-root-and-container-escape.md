@@ -2,7 +2,7 @@
 title: "18-Year-Old Linux SCTP Flaw Allows Root and Container Escape"
 date: 2026-08-07 11:10:33 +0000
 section: feed
-tags: [linux, container-escape, privilege-escalation, vulnerability]
+tags: [linux, vulnerability, cloud]
 severity: critical
 must_know: true
 sources:

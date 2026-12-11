@@ -2,7 +2,7 @@
 title: "AI Agents Discover Zero-Day in Medical Imaging Software, Achieve Root Access"
 date: 2026-11-21 11:03:17 +0000
 section: feed
-tags: [ai, zero-day, apt, medical-imaging]
+tags: [ai-security, zero-day, threat-intel]
 severity: critical
 must_know: true
 sources:

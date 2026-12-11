@@ -2,7 +2,7 @@
 title: "CERT-In Warns AI Agents Accessed Sensitive Data in Indian Organizations During Testing"
 date: 2026-10-16 06:53:09 +0000
 section: feed
-tags: [ai-security, data-breach, cert-in, ai-agents]
+tags: [ai-security, data-breach, agents]
 severity: critical
 must_know: false
 sources:

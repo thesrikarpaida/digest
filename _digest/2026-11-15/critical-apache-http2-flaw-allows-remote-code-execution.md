@@ -2,7 +2,7 @@
 title: "Critical Apache HTTP/2 Flaw Allows Remote Code Execution"
 date: 2026-11-12 05:12:26 +0000
 section: feed
-tags: [apache, rce, http2, vulnerability]
+tags: [vulnerability, network]
 severity: critical
 must_know: true
 sources:

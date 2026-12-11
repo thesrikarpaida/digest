@@ -2,7 +2,7 @@
 title: "Microsoft Defender Driver Can Be Abused to Delete Security Software"
 date: 2026-08-21 15:52:10 +0000
 section: feed
-tags: [windows, privilege-escalation, edr-bypass, microsoft-defender]
+tags: [windows, vulnerability, red-team]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "Malicious PyPI Packages Employ 'DevGating' to Unlock Payloads via Local Dependencies"
 date: 2026-12-03 17:24:41 +0000
 section: feed
-tags: [pypi, supply-chain, python, malware]
+tags: [supply-chain, malware]
 severity: medium
 must_know: false
 sources:

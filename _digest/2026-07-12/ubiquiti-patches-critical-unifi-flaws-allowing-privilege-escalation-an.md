@@ -2,7 +2,7 @@
 title: "Ubiquiti Patches Critical UniFi Flaws Allowing Privilege Escalation and Command Execution"
 date: 2026-07-08 14:38:05 +0000
 section: feed
-tags: [vulnerability, ubiquiti, privilege-escalation, command-execution]
+tags: [vulnerability]
 severity: critical
 must_know: false
 sources:

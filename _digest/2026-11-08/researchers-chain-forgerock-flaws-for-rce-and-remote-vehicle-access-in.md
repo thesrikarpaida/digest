@@ -2,7 +2,7 @@
 title: "Researchers Chain ForgeRock Flaws for RCE and Remote Vehicle Access in Automakers"
 date: 2026-11-07 00:00:00 +0000
 section: deep-dives
-tags: [rce, automotive, forgerock, supply-chain]
+tags: [vulnerability, hardware, supply-chain]
 severity: critical
 must_know: true
 sources:

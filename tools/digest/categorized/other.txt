@@ -1,0 +1,61 @@
+# other.txt: 48 feeds
+# Neither security news nor technique research: product announcements,
+# general tech, social and events. Read by the NEWS stream together with
+# news.txt; the model keeps only what is security relevant. Personal essay
+# blogs moved to people.txt.
+
+# ==== Company and product announcements (not research) (21) ===========
+# CORE
+https://blog.cloudflare.com/rss/
+# EXTENDED
+http://feeds.feedburner.com/Clamav
+http://feeds.feedburner.com/GoogleOnlineSecurityBlog
+https://binary.ninja/feed.xml
+https://bitwarden.com/blog/feed.xml
+https://blacktop.github.io/ipsw/blog/atom.xml
+https://blog.1password.com/index.xml
+https://blog.chromium.org/feeds/posts/default
+https://blog.shodan.io/rss/
+https://blogs.microsoft.com/feed/
+https://cymulate.com/feed/
+https://frida.re/feed.xml
+https://letsencrypt.org/feed.xml
+https://osv.dev/blog/index.xml
+https://outpost24.com/feed/
+https://portswigger.net/blog/rss
+https://salt.security/blog/rss.xml
+https://seclists.org/rss/nmap-announce.rss
+https://signal.org/blog/rss.xml
+https://sternumiot.com/feed/
+https://www.datadoghq.com/blog/index.xml
+
+# ==== General tech and software (not security) (19) ===================
+http://antirez.com/rss
+https://avi.im/blag/index.xml
+https://chrisholdgraf.com/rss.xml
+https://circleci.com/blog/feed.xml
+https://discord.com/blog/rss.xml
+https://frame.work/blog.rss
+https://freenginx.org/index.rss
+https://gitlab.com/feed.atom
+https://go.dev/blog/feed.atom
+https://initialcommit.com/blog/rss.xml
+https://jameshfisher.com/feed.xml
+https://metalbear.co/index.xml
+https://nixos.org/blog/feed.xml
+https://opentofu.org/blog/atom.xml
+https://owncloud.com/feed/
+https://podman-desktop.io/blog/atom.xml
+https://tweak-extension.com/blog/atom.xml
+https://victoronsoftware.com/index.xml
+https://www.cncf.io/feed/
+
+# ==== Social media, events, books and misc (8) ========================
+https://bsidesaugusta.org/feed/
+https://defcon.org/defconrss.xml
+https://infosec.exchange/@badsectorlabs.rss
+https://infosec.exchange/@christophetd.rss
+https://infosec.exchange/@itm4n.rss
+https://nostarch.com/rss.xml
+https://pacmanattack.com/atom.xml
+https://rewardsforjustice.net/feed/

@@ -2,7 +2,7 @@
 title: "Hackers Breach TrueConf, Trojanize Client Installers with Backdoors"
 date: 2026-08-08 14:16:23 +0000
 section: feed
-tags: [supply-chain, trojan, backdoor, trueconf]
+tags: [supply-chain, malware]
 severity: high
 must_know: false
 sources:

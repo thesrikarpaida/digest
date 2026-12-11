@@ -2,7 +2,7 @@
 title: "Passkey Phishing Attacks Hijack Microsoft Cloud Accounts and Exfiltrate Data"
 date: 2026-09-13 10:11:48 +0000
 section: feed
-tags: [phishing, microsoft, cloud-security, data-breach]
+tags: [phishing, cloud, data-breach]
 severity: high
 must_know: false
 sources:

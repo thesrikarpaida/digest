@@ -2,7 +2,7 @@
 title: "GoBalance Flaw Allows Hijacking of .onion Addresses by Recovering Tor Keys"
 date: 2026-10-09 09:03:24 +0000
 section: feed
-tags: [tor, dark-web, vulnerability, hijacking]
+tags: [privacy, vulnerability]
 severity: high
 must_know: false
 sources:

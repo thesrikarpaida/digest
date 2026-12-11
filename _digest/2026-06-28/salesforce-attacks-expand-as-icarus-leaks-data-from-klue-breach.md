@@ -2,7 +2,7 @@
 title: "Salesforce Attacks Expand as Icarus Leaks Data from Klue Breach"
 date: 2026-06-23 22:00:51 +0000
 section: feed
-tags: [breach, salesforce, supply-chain, oauth]
+tags: [data-breach, vulnerability, supply-chain]
 severity: high
 must_know: false
 sources:

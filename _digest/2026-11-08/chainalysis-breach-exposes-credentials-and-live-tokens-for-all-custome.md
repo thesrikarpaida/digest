@@ -2,7 +2,7 @@
 title: "Chainalysis Breach Exposes Credentials and Live Tokens for All Customers"
 date: 2026-11-06 14:17:07 +0000
 section: feed
-tags: [breach, credentials, blockchain, data-leak]
+tags: [data-breach, identity, cybercrime]
 severity: high
 must_know: false
 sources:

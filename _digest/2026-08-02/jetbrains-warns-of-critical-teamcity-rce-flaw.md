@@ -2,7 +2,7 @@
 title: "JetBrains Warns of Critical TeamCity RCE Flaw"
 date: 2026-07-30 22:01:31 +0000
 section: feed
-tags: [jetbrains, teamcity, rce, vulnerability]
+tags: [vulnerability]
 severity: critical
 must_know: false
 sources:

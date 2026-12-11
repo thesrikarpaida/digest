@@ -2,7 +2,7 @@
 title: "OpenAI Pauses Frontier RL Training to Enhance AI Security Defenses"
 date: 2026-08-19 18:06:44 +0000
 section: feed
-tags: [ai, openai, security-controls, responsible-ai]
+tags: [ai-security]
 severity: medium
 must_know: false
 sources:

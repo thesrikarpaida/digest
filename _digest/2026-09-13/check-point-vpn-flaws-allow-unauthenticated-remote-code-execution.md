@@ -2,7 +2,7 @@
 title: "Check Point VPN Flaws Allow Unauthenticated Remote Code Execution"
 date: 2026-09-10 11:45:05 +0000
 section: feed
-tags: [vpn, rce, check-point, vulnerability]
+tags: [network, vulnerability]
 severity: critical
 must_know: true
 sources:

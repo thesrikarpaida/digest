@@ -2,7 +2,7 @@
 title: "Unauthenticated SQL Injection Found in Pi.Alert"
 date: 2026-06-14 07:32:24 +0000
 section: feed
-tags: [sql-injection, unauthenticated, vulnerability, pialert]
+tags: [vulnerability, web]
 severity: critical
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Microsoft Warns Threat Actors Are Ahead in Early AI Race"
 date: 2026-10-01 19:32:47 +0000
 section: feed
-tags: [ai, threat-intelligence, microsoft, cybersecurity]
+tags: [ai-security, threat-intel]
 severity: medium
 must_know: false
 sources:

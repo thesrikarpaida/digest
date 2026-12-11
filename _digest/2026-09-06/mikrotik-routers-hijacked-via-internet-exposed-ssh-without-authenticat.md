@@ -2,7 +2,7 @@
 title: "MikroTik Routers Hijacked via Internet-Exposed SSH Without Authentication"
 date: 2026-09-06 09:32:38 +0000
 section: feed
-tags: [mikrotik, ssh, router-exploit, unauthenticated]
+tags: [network, vulnerability]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "AryStinger Botnet Compromises Thousands of D-Link Routers"
 date: 2026-06-21 14:14:22 +0000
 section: feed
-tags: [botnet, d-link, router, malware]
+tags: [malware, network]
 severity: medium
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "NASA AIT-GUI Flaws Allow Unauthenticated Spacecraft Command Execution"
 date: 2026-08-20 11:05:11 +0000
 section: feed
-tags: [nasa, spacecraft, rce, critical-infrastructure]
+tags: [vulnerability, ics-ot]
 severity: critical
 must_know: false
 sources:

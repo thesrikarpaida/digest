@@ -2,7 +2,7 @@
 title: "Hackers Hijack Hotel Wi-Fi DNS to Steal Microsoft 365 Accounts"
 date: 2026-07-24 17:50:37 +0000
 section: feed
-tags: [phishing, dns-hijacking, microsoft-365]
+tags: [phishing, network, identity]
 severity: high
 must_know: false
 sources:

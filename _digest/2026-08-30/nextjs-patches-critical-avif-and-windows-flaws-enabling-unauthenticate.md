@@ -2,7 +2,7 @@
 title: "Next.js Patches Critical AVIF and Windows Flaws Enabling Unauthenticated RCE"
 date: 2026-08-27 15:13:00 +0000
 section: feed
-tags: [nextjs, rce, cve, web-framework]
+tags: [web, vulnerability]
 severity: critical
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "FBI and CISA Warn of Russian Intelligence Targeting Signal Backup Keys"
 date: 2026-06-26 22:06:17 +0000
 section: feed
-tags: [apt, phishing, signal, russia]
+tags: [threat-intel, phishing, privacy]
 severity: critical
 must_know: true
 sources:

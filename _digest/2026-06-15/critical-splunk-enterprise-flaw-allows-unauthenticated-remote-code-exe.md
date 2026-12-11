@@ -2,7 +2,7 @@
 title: "Critical Splunk Enterprise Flaw Allows Unauthenticated Remote Code Execution"
 date: 2026-06-13 13:23:03 +0000
 section: feed
-tags: [splunk, rce, unauthenticated, cve]
+tags: [vulnerability]
 severity: critical
 must_know: false
 sources:

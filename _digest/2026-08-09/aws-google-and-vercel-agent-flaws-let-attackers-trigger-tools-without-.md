@@ -2,7 +2,7 @@
 title: "AWS, Google, and Vercel Agent Flaws Let Attackers Trigger Tools Without Model Execution"
 date: 2026-08-06 08:57:30 +0000
 section: feed
-tags: [ai-security, cloud-security, prompt-injection, agent-orchestration]
+tags: [ai-security, cloud, llm]
 severity: high
 must_know: false
 sources:

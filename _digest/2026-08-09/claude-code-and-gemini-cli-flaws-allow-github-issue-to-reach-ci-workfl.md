@@ -2,7 +2,7 @@
 title: "Claude Code and Gemini CLI Flaws Allow GitHub Issue to Reach CI Workflow Secrets"
 date: 2026-08-07 08:18:35 +0000
 section: feed
-tags: [ai-security, cicd, github, prompt-injection]
+tags: [ai-security, supply-chain, llm]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Adobe ColdFusion Security Bulletin APSB26-68 Addresses Numerous Vulnerabilities"
 date: 2026-07-02 16:38:28 +0000
 section: feed
-tags: [adobe, coldfusion, vulnerability, patch]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Trojanized npm Packages Use NullReceiver Tactic to Decode C2 IP from Blockchain"
 date: 2026-08-05 13:41:27 +0000
 section: feed
-tags: [npm, supply-chain, c2, blockchain]
+tags: [supply-chain, red-team, cybercrime]
 severity: high
 must_know: false
 sources:

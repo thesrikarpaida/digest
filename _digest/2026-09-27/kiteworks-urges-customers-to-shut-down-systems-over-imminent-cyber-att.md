@@ -2,7 +2,7 @@
 title: "Kiteworks Urges Customers to Shut Down Systems Over Imminent Cyber Attack Warning"
 date: 2026-09-26 07:48:33 +0000
 section: feed
-tags: [kiteworks, zero-day, breach-warning, incident-response]
+tags: [zero-day, data-breach, dfir]
 severity: critical
 must_know: true
 sources:

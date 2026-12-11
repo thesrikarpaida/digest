@@ -2,7 +2,7 @@
 title: "ConsentFix and ClickFix Attacks Hijack Microsoft 365 Accounts in Seconds"
 date: 2026-07-02 14:00:10 +0000
 section: feed
-tags: [microsoft-365, phishing, mfa-bypass]
+tags: [identity, phishing]
 severity: high
 must_know: false
 sources:

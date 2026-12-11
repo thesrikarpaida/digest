@@ -2,7 +2,7 @@
 title: "Microsoft Attributes Mastra AI Supply Chain Attack to North Korean Hackers"
 date: 2026-06-20 14:09:19 +0000
 section: feed
-tags: [supply-chain, north-korea, npm, ai]
+tags: [supply-chain, threat-intel, ai-security]
 severity: high
 must_know: true
 sources:

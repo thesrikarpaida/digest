@@ -2,7 +2,7 @@
 title: "GoldenEyeDog Subgroup Linked to DigiCert Breach and Code-Signing Certificate Theft"
 date: 2026-07-17 16:39:16 +0000
 section: feed
-tags: [apt, breach, digicert, supply-chain]
+tags: [threat-intel, data-breach, supply-chain]
 severity: high
 must_know: false
 sources:

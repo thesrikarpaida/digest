@@ -2,7 +2,7 @@
 title: "Claude Chrome Extension Flaw Allows Malicious Extensions to Trigger AI Actions"
 date: 2026-07-16 19:26:07 +0000
 section: feed
-tags: [ai-security, browser-extension, vulnerability, claude]
+tags: [ai-security, web, vulnerability]
 severity: high
 must_know: false
 sources:

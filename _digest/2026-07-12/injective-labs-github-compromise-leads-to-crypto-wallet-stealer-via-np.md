@@ -2,7 +2,7 @@
 title: "Injective Labs GitHub Compromise Leads to Crypto Wallet Stealer via npm"
 date: 2026-07-10 16:29:00 +0000
 section: feed
-tags: [supply-chain, cryptocurrency, malware, npm]
+tags: [supply-chain, cybercrime, malware]
 severity: critical
 must_know: true
 sources:

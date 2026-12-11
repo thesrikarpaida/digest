@@ -2,7 +2,7 @@
 title: "Alleged TeamPCP Hackers Charged in Australia Over Major Supply Chain Attacks"
 date: 2026-08-27 11:56:26 +0000
 section: feed
-tags: [cybercrime, supply-chain, arrests, threat-actor]
+tags: [cybercrime, supply-chain, policy]
 severity: high
 must_know: false
 sources:

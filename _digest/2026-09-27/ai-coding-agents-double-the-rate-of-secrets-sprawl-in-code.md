@@ -2,7 +2,7 @@
 title: "AI Coding Agents Double the Rate of Secrets Sprawl in Code"
 date: 2026-09-24 11:00:00 +0000
 section: feed
-tags: [ai-security, secrets-management, developer-security, supply-chain]
+tags: [ai-security, appsec, supply-chain]
 severity: high
 must_know: false
 sources:

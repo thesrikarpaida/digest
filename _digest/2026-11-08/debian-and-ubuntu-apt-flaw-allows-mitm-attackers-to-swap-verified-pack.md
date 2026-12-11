@@ -2,7 +2,7 @@
 title: "Debian and Ubuntu APT Flaw Allows MitM Attackers to Swap Verified Packages"
 date: 2026-11-04 17:00:46 +0000
 section: feed
-tags: [apt, linux, supply-chain, mitm]
+tags: [threat-intel, linux, supply-chain]
 severity: critical
 must_know: false
 sources:

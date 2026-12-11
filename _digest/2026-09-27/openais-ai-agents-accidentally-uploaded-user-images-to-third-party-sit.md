@@ -2,7 +2,7 @@
 title: "OpenAI's AI Agents Accidentally Uploaded User Images to Third-Party Sites"
 date: 2026-09-26 12:28:41 +0000
 section: feed
-tags: [ai-security, privacy, data-leakage, openai]
+tags: [ai-security, privacy, data-breach]
 severity: medium
 must_know: false
 sources:

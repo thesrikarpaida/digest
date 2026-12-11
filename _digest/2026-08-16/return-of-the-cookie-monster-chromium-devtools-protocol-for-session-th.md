@@ -2,7 +2,7 @@
 title: "Return of the Cookie Monster: Chromium DevTools Protocol for Session Theft"
 date: 2026-08-13 16:00:00 +0000
 section: deep-dives
-tags: [browser-security, cookie-theft, post-exploitation, chromium]
+tags: [web, identity, red-team]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Google, Anthropic, and OpenAI Launch New Cyber AI Models and Safeguard Programs"
 date: 2026-09-02 18:27:49 +0000
 section: feed
-tags: [ai-security, google, anthropic, openai]
+tags: [ai-security]
 severity: low
 must_know: false
 sources:

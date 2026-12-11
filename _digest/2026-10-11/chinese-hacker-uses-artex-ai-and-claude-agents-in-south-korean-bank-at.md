@@ -2,7 +2,7 @@
 title: "Chinese Hacker Uses ARTEX AI and Claude Agents in South Korean Bank Attacks"
 date: 2026-10-10 14:16:17 +0000
 section: feed
-tags: [ai, apt, cyberattack, south-korea]
+tags: [ai-security, threat-intel]
 severity: critical
 must_know: true
 sources:

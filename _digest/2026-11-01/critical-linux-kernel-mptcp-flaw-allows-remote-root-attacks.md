@@ -2,7 +2,7 @@
 title: "Critical Linux Kernel MPTCP Flaw Allows Remote Root Attacks"
 date: 2026-10-30 21:09:46 +0000
 section: feed
-tags: [linux, kernel, rce, mptcp]
+tags: [linux, kernel, vulnerability]
 severity: critical
 must_know: true
 sources:

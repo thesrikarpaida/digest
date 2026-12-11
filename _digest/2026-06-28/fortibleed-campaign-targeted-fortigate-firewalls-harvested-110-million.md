@@ -2,7 +2,7 @@
 title: "FortiBleed Campaign Targeted FortiGate Firewalls, Harvested 110 Million Credentials"
 date: 2026-06-23 18:20:49 +0000
 section: feed
-tags: [apt, credential-theft, fortigate, malware]
+tags: [threat-intel, identity, network]
 severity: critical
 must_know: false
 sources:

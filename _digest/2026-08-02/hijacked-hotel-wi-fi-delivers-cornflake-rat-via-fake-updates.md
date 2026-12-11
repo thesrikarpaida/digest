@@ -2,7 +2,7 @@
 title: "Hijacked Hotel Wi-Fi Delivers CornFlake RAT via Fake Updates"
 date: 2026-08-01 06:29:05 +0000
 section: feed
-tags: [malware, rat, wi-fi, state-sponsored]
+tags: [malware, network, threat-intel]
 severity: high
 must_know: false
 sources:

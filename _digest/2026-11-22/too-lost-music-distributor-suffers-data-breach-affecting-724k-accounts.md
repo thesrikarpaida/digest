@@ -2,7 +2,7 @@
 title: "Too Lost Music Distributor Suffers Data Breach Affecting 724k Accounts"
 date: 2026-11-20 19:17:16 +0000
 section: feed
-tags: [data-breach, music-industry, passwords, pii]
+tags: [data-breach, identity]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Nearly 800 Malicious npm Packages Deliver Cross-Platform RAT and Infostealer"
 date: 2026-08-07 18:48:17 +0000
 section: feed
-tags: [npm, supply-chain, malware, infostealer]
+tags: [supply-chain, malware]
 severity: critical
 must_know: true
 sources:

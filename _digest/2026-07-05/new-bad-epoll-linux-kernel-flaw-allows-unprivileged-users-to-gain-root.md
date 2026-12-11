@@ -2,7 +2,7 @@
 title: "New 'Bad Epoll' Linux Kernel Flaw Allows Unprivileged Users to Gain Root"
 date: 2026-07-03 19:40:01 +0000
 section: feed
-tags: [linux, kernel, privilege-escalation]
+tags: [linux, kernel, vulnerability]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "MI5 Warns China's MSS Funded Research Involving 100+ U.K. Academics"
 date: 2026-10-03 14:38:46 +0000
 section: feed
-tags: [espionage, china, intelligence, academia]
+tags: [threat-intel]
 severity: high
 must_know: false
 sources:

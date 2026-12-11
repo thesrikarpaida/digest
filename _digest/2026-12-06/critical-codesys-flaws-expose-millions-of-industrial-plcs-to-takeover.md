@@ -2,7 +2,7 @@
 title: "Critical CODESYS Flaws Expose Millions of Industrial PLCs to Takeover"
 date: 2026-12-03 17:43:10 +0000
 section: feed
-tags: [codesys, ics, plc, ot-security]
+tags: [ics-ot]
 severity: critical
 must_know: false
 sources:

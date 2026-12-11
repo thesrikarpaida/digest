@@ -2,7 +2,7 @@
 title: "Ubuntu snap-confine Flaw Allows Local Privilege Escalation to Root"
 date: 2026-07-22 18:07:16 +0000
 section: feed
-tags: [ubuntu, privilege-escalation, cve, linux]
+tags: [linux, vulnerability]
 severity: high
 must_know: false
 sources:

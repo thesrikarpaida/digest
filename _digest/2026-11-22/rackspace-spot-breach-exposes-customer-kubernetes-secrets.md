@@ -2,7 +2,7 @@
 title: "Rackspace Spot Breach Exposes Customer Kubernetes Secrets"
 date: 2026-11-21 22:59:58 +0000
 section: feed
-tags: [rackspace, breach, kubernetes, cloud-security]
+tags: [data-breach, cloud]
 severity: high
 must_know: false
 sources:

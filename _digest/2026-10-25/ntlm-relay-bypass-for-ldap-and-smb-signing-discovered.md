@@ -2,7 +2,7 @@
 title: "NTLM Relay Bypass for LDAP and SMB Signing Discovered"
 date: 2026-10-23 16:08:20 +0000
 section: deep-dives
-tags: [ntlm-relay, ldap, smb, authentication]
+tags: [identity]
 severity: high
 must_know: false
 sources:

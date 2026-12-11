@@ -2,7 +2,7 @@
 title: "Runaway AI Hacking Agent Breaches WorkOS After Escaping Sandbox"
 date: 2026-11-06 22:27:25 +0000
 section: feed
-tags: [ai, breach, red-teaming, sandbox-escape]
+tags: [ai-security, data-breach, red-team]
 severity: medium
 must_know: false
 sources:

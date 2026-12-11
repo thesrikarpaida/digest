@@ -2,7 +2,7 @@
 title: "Phantom Squatting: AI-Hallucinated Domains Used for Phishing and Malware"
 date: 2026-07-01 07:20:51 +0000
 section: feed
-tags: [ai, phishing, supply-chain]
+tags: [ai-security, phishing, supply-chain]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Google Fixes Zero-Click Android Video Decoder and IMS Remote Code Execution Flaws"
 date: 2026-12-02 15:30:43 +0000
 section: feed
-tags: [android, google, rce, mobile-security]
+tags: [mobile, vulnerability]
 severity: high
 must_know: false
 sources:

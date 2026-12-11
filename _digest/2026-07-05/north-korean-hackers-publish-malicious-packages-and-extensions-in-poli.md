@@ -2,7 +2,7 @@
 title: "North Korean Hackers Publish Malicious Packages and Extensions in PolinRider Campaign"
 date: 2026-07-04 11:17:24 +0000
 section: feed
-tags: [supply-chain, north-korea, malware]
+tags: [supply-chain, threat-intel, malware]
 severity: high
 must_know: false
 sources:

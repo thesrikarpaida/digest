@@ -2,7 +2,7 @@
 title: "China-Aligned TA419 Targets U.S. AI Policy Experts with Microsoft AitM Phishing"
 date: 2026-10-04 07:20:32 +0000
 section: feed
-tags: [apt, phishing, ai, china]
+tags: [threat-intel, phishing, ai-security]
 severity: high
 must_know: false
 sources:

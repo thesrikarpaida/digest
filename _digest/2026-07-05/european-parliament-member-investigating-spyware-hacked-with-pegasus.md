@@ -2,7 +2,7 @@
 title: "European Parliament Member Investigating Spyware Hacked with Pegasus"
 date: 2026-07-03 11:05:43 +0000
 section: feed
-tags: [pegasus, spyware, state-sponsored]
+tags: [malware, threat-intel]
 severity: high
 must_know: false
 sources:

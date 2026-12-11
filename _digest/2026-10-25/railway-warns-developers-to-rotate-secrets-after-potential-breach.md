@@ -2,7 +2,7 @@
 title: "Railway Warns Developers to Rotate Secrets After Potential Breach"
 date: 2026-10-22 11:15:42 +0000
 section: feed
-tags: [data-breach, cloud-security, secrets-management, developer-tools]
+tags: [data-breach, cloud, appsec]
 severity: high
 must_know: false
 sources:

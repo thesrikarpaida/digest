@@ -2,7 +2,7 @@
 title: "Three Chained Zero-Days in Siemens ROX II OT Switches Allow Persistent Root Access"
 date: 2026-07-17 10:00:24 +0000
 section: deep-dives
-tags: [ot-security, zero-day, siemens, privilege-escalation]
+tags: [ics-ot, zero-day, detection]
 severity: critical
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Critical Cursor AI Editor Flaws Allow Prompt Injection to Escape Sandbox and Run Commands"
 date: 2026-07-01 14:42:54 +0000
 section: feed
-tags: [ai, prompt-injection, rce, vulnerability]
+tags: [ai-security, llm, vulnerability]
 severity: critical
 must_know: true
 sources:

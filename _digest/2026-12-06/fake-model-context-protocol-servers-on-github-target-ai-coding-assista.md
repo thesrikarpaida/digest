@@ -2,7 +2,7 @@
 title: "Fake Model Context Protocol Servers on GitHub Target AI Coding Assistants"
 date: 2026-12-03 17:04:49 +0000
 section: feed
-tags: [supply-chain, ai-agents, github, infostealer]
+tags: [supply-chain, agents, ai-security]
 severity: high
 must_know: false
 sources:

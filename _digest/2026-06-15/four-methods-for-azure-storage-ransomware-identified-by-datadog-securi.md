@@ -2,7 +2,7 @@
 title: "Four Methods for Azure Storage Ransomware Identified by Datadog Security Labs"
 date: 2026-06-15 00:00:00 +0000
 section: deep-dives
-tags: [azure, cloud-security, ransomware, storage]
+tags: [cloud, ransomware]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Unpatched XRING Flaw in Alibaba's XQUIC Library Crashes HTTP/3 Servers"
 date: 2026-07-10 11:47:43 +0000
 section: feed
-tags: [vulnerability, http3, denial-of-service, xquic]
+tags: [vulnerability, network]
 severity: critical
 must_know: false
 sources:

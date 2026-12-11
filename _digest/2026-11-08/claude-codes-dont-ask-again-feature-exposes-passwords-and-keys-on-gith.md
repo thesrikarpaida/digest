@@ -2,7 +2,7 @@
 title: "Claude Code's 'Don't Ask Again' Feature Exposes Passwords and Keys on GitHub"
 date: 2026-11-07 06:44:17 +0000
 section: feed
-tags: [ai, data-leak, credentials, github]
+tags: [ai-security, data-breach, identity]
 severity: high
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "Microsoft Patches Record 974 Vulnerabilities, Including Two Zero-Days"
 date: 2026-09-09 04:41:29 +0000
 section: feed
-tags: [patch-tuesday, zero-day, microsoft, vulnerabilities]
+tags: [vulnerability, windows, zero-day]
 severity: critical
 must_know: true
 sources:

@@ -2,7 +2,7 @@
 title: "VMware vCenter Hit by Critical Authentication Bypass Flaw"
 date: 2026-11-24 13:28:26 +0000
 section: feed
-tags: [vmware, vcenter, authentication-bypass, cve]
+tags: [cloud, vulnerability]
 severity: critical
 must_know: false
 sources:

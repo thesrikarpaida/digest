@@ -2,7 +2,7 @@
 title: "New Windows 'LegacyHive' Zero-Day Grants Admin Privileges"
 date: 2026-07-17 11:05:30 +0000
 section: feed
-tags: [windows, zero-day, privilege-escalation, exploit]
+tags: [windows, zero-day, vulnerability]
 severity: critical
 must_know: true
 sources:

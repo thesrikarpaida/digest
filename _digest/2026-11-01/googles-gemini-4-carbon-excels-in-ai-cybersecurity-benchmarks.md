@@ -2,7 +2,7 @@
 title: "Google's Gemini 4 Carbon Excels in AI Cybersecurity Benchmarks"
 date: 2026-10-29 13:42:40 +0000
 section: feed
-tags: [ai, google-gemini, vulnerability-research, cybersecurity]
+tags: [ai-security, vulnerability]
 severity: medium
 must_know: false
 sources:

@@ -2,7 +2,7 @@
 title: "QNAP Warns of Plex2Shell Attacks Breaching NAS Devices"
 date: 2026-11-06 17:04:23 +0000
 section: feed
-tags: [qnap, nas, plex, exploitation]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

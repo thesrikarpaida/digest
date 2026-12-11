@@ -2,7 +2,7 @@
 title: "Amazon Kiro Prompt Injection Can Exfiltrate Sensitive Data"
 date: 2026-08-27 13:39:56 +0000
 section: feed
-tags: [ai-security, prompt-injection, data-exfiltration, ide]
+tags: [ai-security, llm, data-breach]
 severity: high
 must_know: false
 sources:

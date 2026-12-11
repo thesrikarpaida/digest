@@ -1,0 +1,12 @@
+{%- comment -%}
+  Tag chips for a section with `digest_tag_pages: true` (see
+  _plugins/digest-paginator.rb). Usage: {% include digest-tags.html base="/skills/" %}
+{%- endcomment -%}
+{%- if page.digest_tags and page.digest_tags.size > 0 -%}
+<nav class="digest-tags" aria-label="Filter by topic">
+<a class="digest-tag{% unless page.digest_active_tag %} digest-tag--active{% endunless %}" href="{{ include.base | relative_url }}">{{ include.all_label | default: "all" }}</a>
+{%- for t in page.digest_tags -%}
+<a class="digest-tag{% if page.digest_active_tag == t.name %} digest-tag--active{% endif %}" href="{{ t.url | relative_url }}">{{ t.name | escape }}<span class="digest-tag__count">{{ t.count }}</span></a>
+{%- endfor -%}
+</nav>
+{%- endif -%}

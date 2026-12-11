@@ -2,7 +2,7 @@
 title: "Amgen Discloses Cloud Data Breach Affecting Patient Health Information"
 date: 2026-07-31 22:16:42 +0000
 section: feed
-tags: [data-breach, cloud-security, healthcare, third-party]
+tags: [data-breach, cloud, supply-chain]
 severity: high
 must_know: false
 sources:

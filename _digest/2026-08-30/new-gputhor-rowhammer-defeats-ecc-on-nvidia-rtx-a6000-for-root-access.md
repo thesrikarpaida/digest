@@ -2,7 +2,7 @@
 title: "New GPUThor Rowhammer Defeats ECC on NVIDIA RTX A6000 for Root Access"
 date: 2026-08-27 08:13:11 +0000
 section: deep-dives
-tags: [hardware-security, gpu, rowhammer, privilege-escalation]
+tags: [hardware, vulnerability]
 severity: critical
 must_know: false
 sources:

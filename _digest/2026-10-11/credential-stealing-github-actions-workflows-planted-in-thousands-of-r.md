@@ -2,7 +2,7 @@
 title: "Credential-Stealing GitHub Actions Workflows Planted in Thousands of Repositories"
 date: 2026-10-09 19:14:28 +0000
 section: feed
-tags: [supply-chain, github, credential-theft, open-source]
+tags: [supply-chain, identity, tooling]
 severity: critical
 must_know: true
 sources:

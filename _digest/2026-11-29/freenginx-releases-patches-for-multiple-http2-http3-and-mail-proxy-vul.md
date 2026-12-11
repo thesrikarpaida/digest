@@ -2,7 +2,7 @@
 title: "freenginx Releases Patches for Multiple HTTP/2, HTTP/3, and Mail Proxy Vulnerabilities"
 date: 2026-11-23 21:00:00 +0000
 section: feed
-tags: [freenginx, nginx, cve, patch]
+tags: [vulnerability]
 severity: high
 must_know: false
 sources:

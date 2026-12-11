@@ -2,7 +2,7 @@
 title: "OpenAI Previews GPT-5.6 Sol with Restricted Access and Stronger Cyber Safeguards"
 date: 2026-06-27 12:19:37 +0000
 section: feed
-tags: [ai, openai, cyber-safeguards, llm]
+tags: [ai-security, llm]
 severity: low
 must_know: false
 sources:

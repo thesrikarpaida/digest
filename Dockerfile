@@ -21,5 +21,5 @@ COPY . .
 # 4000 = Jekyll server, 35729 = LiveReload
 EXPOSE 4000 35729
 
-# Serve with the configured baseurl (/blog) -> http://localhost:4000/blog/
+# Serve with the configured baseurl (/digest) -> http://localhost:4000/digest/
 CMD ["bundle", "exec", "jekyll", "serve", "--host", "0.0.0.0", "--livereload", "--force_polling"]

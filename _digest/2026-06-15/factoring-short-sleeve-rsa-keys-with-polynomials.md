@@ -2,7 +2,7 @@
 title: "Factoring 'Short-Sleeve' RSA Keys with Polynomials"
 date: 2026-06-12 11:00:00 +0000
 section: deep-dives
-tags: [cryptography, rsa, vulnerability, mathematics]
+tags: [crypto, vulnerability, ics-ot]
 severity: high
 must_know: false
 sources:
