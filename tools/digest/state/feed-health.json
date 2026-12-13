@@ -1,0 +1,2052 @@
+{
+ "http://antirez.com/rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "http://feeds.feedburner.com/Clamav": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "http://feeds.feedburner.com/GoogleOnlineSecurityBlog": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "http://feeds.feedburner.com/GynvaelColdwindPL": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "http://feeds.feedburner.com/blogspot/ofozM": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://0xdarkvortex.dev/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://0xdf.gitlab.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://0xsp.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://0xsultan.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://0xv1n.github.io/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://3sjay.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://5pider.net/blog/atom.xml": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://5pider.net/blog/atom.xml",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://5stars217.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://a13xp0p0v.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://aadinternals.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://ackee.xyz/blog/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://ackee.xyz/blog/feed/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://adamdoupe.com/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://adamobeng.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://adepts.of0x.cc/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://advisory.splunk.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://agrohacksstuff.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://alephsecurity.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://alexplaskett.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://amalmurali.me/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://amitschendel.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://androidoffsec.withgoogle.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://antoinevastel.com/feed.xml": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "not a feed (SAXParseException)",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://appsec.guide/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://arseniyshestakov.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://artemonsecurity.blogspot.com/feeds/posts/default": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://assume-breach.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://avi.im/blag/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://awssecuritydigest.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://azeria-labs.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://badoption.eu/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://billdemirkapi.me/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://binary.ninja/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://bitwarden.com/blog/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blacktop.github.io/ipsw/blog/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blackwinghq.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.1password.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.badsectorlabs.com/feeds/all.atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.bitsadmin.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.checkymander.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.christophetd.fr/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.chromium.org/feeds/posts/default": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.cloudflare.com/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.cryptographyengineering.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.delivr.to/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.dfsec.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.didierstevens.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.doyensec.com/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.exodusintel.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.exploits.club/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.fox-it.com/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://blog.fox-it.com/feed/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.foxio.io/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "HTTPSConnectionPool(host='blog.foxio.io', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='blog.foxio.io', port=443) at 0x78d3285bdfd0>, 'Connectio",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.hrncirik.net/atom.xml": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://blog.hrncirik.net/atom.xml",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.impalabs.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.includesecurity.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.isosceles.com/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.karims.cloud/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.neuvik.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.nviso.eu/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.openthreatresearch.com/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.orange.tw/atom": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.projectdiscovery.io/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.pwnedlabs.io/rss.xml": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://blog.pwnedlabs.io/rss.xml",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.qualys.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.quarkslab.com/feeds/all.atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.redxorblue.com/feeds/posts/default": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.ret2.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.reveng.ai/rss/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://reveng.ai:443/blog/rss",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.ryotak.net/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.scrt.ch/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.shodan.io/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.slowerzs.net/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.stratumsecurity.com/rss/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://blog.stratumsecurity.com/rss/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.sunggwanchoi.com/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.syss.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.talosintelligence.com/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.thc.org/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.theori.io/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "not a feed (SAXParseException)",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.thinkst.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.trailofbits.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.washi.dev/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.whiteflag.io/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blog.xpnsec.com/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://blogs.microsoft.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://bohops.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://br0k3nlab.com/LoFP/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://br0k3nlab.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://breakdev.org/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://bsidesaugusta.org/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://bugs.xdavidhu.me/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://cajundiscordian.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://captmeelo.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://cedowens.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://censys.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://cerbersec.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://certitude.consulting/blog/en/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://ch4ik0.github.io/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://chesterlebron.blogspot.com/feeds/posts/default": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://chrisholdgraf.com/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://cicada-8.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://circleci.com/blog/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://citizenlab.ca/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://claroty.com/team82/disclosure-dashboard/feed/atom": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://clearbluejar.github.io/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://clo.ng/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://cloudbrothers.info/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://code-white.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://cofense.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://computer.rip/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://comsec.ethz.ch/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://connormcgarr.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://corelab.tech/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://csandker.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://ctf.re/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://cyb3rops.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://cyberstoph.org/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://cymulate.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://danaepp.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://danrevah.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://dayzerosec.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://dazzyddos.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://decoded.avast.io/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "not a feed (no entries or title)",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://decoder.cloud/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://deda.lol/index.xml": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "not a feed (SAXParseException)",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://defcon.org/defconrss.xml": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://detect.fyi/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://dfir.ch/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://dirkjanm.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://discord.com/blog/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://dispatch.redteams.fyi/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://disrel.com/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "not a feed (SAXParseException)",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://doar-e.github.io/feeds/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://doubleagent.net/rss/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://haxrob.net/rss/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://doublepulsar.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://dr4k0nia.github.io/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://driesdepoorter.be/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://dustri.org/b/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://eaton-works.com/feed.atom": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://edermi.github.io/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://en.hackndo.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://engineering.avast.io/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "not a feed (no entries or title)",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://etenal.me/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://ethicalchaos.dev/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://evanconnelly.github.io/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://evotec.xyz/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://exploitreversing.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://falconforce.nl/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://fathy.fr/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://feeds.feedburner.com/HaveIBeenPwnedLatestBreaches": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://feeds.feedburner.com/TheHackersNews": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://fin3ss3g0d.net/index.php/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://fortbridge.co.uk/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "502 Server Error: Bad Gateway for url: https://fortbridge.co.uk/feed/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://frame.work/blog.rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://francozappa.github.io/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://freenginx.org/index.rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://frereit.de/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://frida.re/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://frischkorn-nicholas.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://frycos.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://gergelykalman.com/feeds/all.atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://git.culbertreport.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://gitlab.com/feed.atom": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://go.dev/blog/feed.atom": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://goingbeyondgrep.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://goodworkaround.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://googleprojectzero.blogspot.com/feeds/posts/default": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://gosecure.ai/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "not a feed (SAXParseException)",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://grahamhelton.com/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://grimmie.net/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://h0mbre.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://hackcompute.com/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://hackingthe.cloud/feed_rss_created.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://hacktodef.com/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://haggis-m.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://harfanglab.io/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://hausec.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://haxx.in/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://her0ness.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://icyguider.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://ii4gsp.github.io/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://imlzq.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://infosec.exchange/@badsectorlabs.rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://infosec.exchange/@christophetd.rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://infosec.exchange/@itm4n.rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://initialcommit.com/blog/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://ipslav.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://itm4n.github.io/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://jackson-t.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://jakewnuk.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://jameshfisher.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://jasonppy.github.io/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://jdomeracki.github.io/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://jfmeee.hashnode.dev/rss.xml": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://jfmeee.hashnode.dev/rss.xml",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://jhalon.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://jhftss.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://jub0bs.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://kentindell.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://khronokernel.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://krebsonsecurity.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://labs.iximiuz.com/feed.rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://labs.nettitude.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://labs.watchtowr.com/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://lcamtuf.substack.com/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://lcamtuf.substack.com/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://letsencrypt.org/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://luemmelsec.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://m101.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://m365internals.com/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://m365internals.com/feed/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://m417z.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://m4lwhere.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://maia.crimew.gay/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://malacupa.com/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://malicious.link/posts/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://malwaremaloney.blogspot.com/feeds/posts/default": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://malwaretech.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://marcoramilli.com/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://masterccc.github.io/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://mattfrisbie.substack.com/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://mattfrisbie.substack.com/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://mayfly277.github.io/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@0xcc00/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@MorattiSec/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/@MorattiSec/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@TalBeerySec/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/@TalBeerySec/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@airlockdigital/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@bobbyrsec/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@byq/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@cy1337/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@enki-techblog/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@fakasler/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@flytechoriginal/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/@flytechoriginal/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@frycos/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/@frycos/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@matterpreter/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/@matterpreter/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@mitrecaldera/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@sam0-0/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/@sam0-0/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@soufianehabti/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/@soufianehabti/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@tamirye94/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/@tamirye94/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/@xploiterd/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/@xploiterd/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/feed/@dub-flow": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/feed/@dub-flow",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://medium.com/feed/@kostas-ts": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://medium.com/feed/@kostas-ts",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://memorycorruption.net/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://metalbear.co/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://mgeeky.tech/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "521 Server Error: <none> for url: https://mgeeky.tech/feed/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://mikko-kenttala.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://mjg59.dreamwidth.org/data/rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://modexp.wordpress.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://mrbruh.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://msrc.microsoft.com/blog/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "not a feed (SAXParseException)",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://msrc.microsoft.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://muirey03.blogspot.com/feeds/posts/default": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://n1ght-w0lf.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://n4r1b.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://nasbench.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://neil.computer/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://neilmadden.blog/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://neodyme.io/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://nickb.website/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://nicolasuter.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://nixos.org/blog/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://nostarch.com/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://objective-see.org/rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://observationsinsecurity.com/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "HTTPSConnectionPool(host='observationsinsecurity.com', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='observationsinsecurity.com', port=443): Fa",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://offensivedefence.co.uk/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://offsec.almond.consulting/feeds/all.atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://opentofu.org/blog/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://osv.dev/blog/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://outpost24.com/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://outpost24.com/feed/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://owncloud.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://pacmanattack.com/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://pagedout.institute/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://palant.info/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://pascscha.ch/weblog/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://pentestlab.blog/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://permiso.io/blog/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://peterjson.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://pgj11.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://philkeeble.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://plowsec.github.io/atom": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://pluralistic.net/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://podman-desktop.io/blog/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://poppopret.org/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://portswigger.net/blog/rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://portswigger.net/daily-swig/rss": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "not a feed (SAXParseException)",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://portswigger.net/research/rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://positive.security/blog/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://posts.specterops.io/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "not a feed (SAXParseException)",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://probl.me/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://projectblack.io/blog/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://pwning.tech/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://r00tkitsmm.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://r1ru.github.io/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://raesene.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://rastamouse.me/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://rbf.dev/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://redcanary.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://redhuntlabs.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://redteaming.co.uk/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://research.aurainfosec.io/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://research.ifcr.dk/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://research.openanalysis.net/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://restoreprivacy.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://ret2rop.blogspot.com/feeds/posts/default": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://revers.engineering/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://revflash.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://rewardsforjustice.net/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://rezaduty-1685945445294.hashnode.dev/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://rhinosecuritylabs.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://riccardoancarani.github.io/feed.xml": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://riccardoancarani.github.io/feed.xml",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://rift.stacktitan.com/rss/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://rootsecdev.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://rss.beehiiv.com/feeds/gQxaV1KHkQ.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://rtx.meta.security/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://s1ckb017.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://s3cur3th1ssh1t.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://sabotagesec.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://salt.security/blog/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://samcurry.net/api/feed.rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://sansec.io/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://scorpiosoftware.net/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://sec.okta.com/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://seclists.org/rss/nmap-announce.rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://secret.club/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://securelist.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://securityaffairs.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://securitylabs.datadoghq.com/rss/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://securitymaven.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://sensepost.com/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://sh3llsp4wn.github.io/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://shells.systems/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "521 Server Error: <none> for url: https://shells.systems/feed/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://shellsharks.com/feeds/all-feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://shenaniganslabs.io/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://shorsec.io/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://signal.org/blog/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://simondotsh.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://skelsec.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://skii.dev/rss/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "502 Server Error: Bad Gateway for url: https://skii.dev/rss/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://skr1x.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://sockpuppets.medium.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://spaceraccoon.dev/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://specterops.io/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://srcincite.io/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://srd.cx/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://starlabs.sg/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://sternumiot.com/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://summoning.team/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://syfuhs.net/feed/atom/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://taggart-tech.com/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://talosintelligence.com/vulnerability_reports/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://tastypepperoni.medium.com/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "429 Client Error: Too Many Requests for url: https://tastypepperoni.medium.com/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://thalpius.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://the-deniss.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://thecontractor.io/rss/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://thecontractor.io/rss/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://thecybershelf.substack.com/feed": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://thecybershelf.substack.com/feed",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://thedfirreport.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://theevilbit.github.io/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://therealunicornsecurity.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://thievi.sh/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://tierzerosecurity.co.nz/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://trevorsaudi.com/posts/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://trustedsec.com/feed.rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://tweak-extension.com/blog/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://unit42.paloaltonetworks.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://universalshards.com/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://v3ded.github.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://vanmieghem.io/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://victoronsoftware.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://vollragm.github.io/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://whereisk0shl.top/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://whiteknightlabs.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://whynotsecurity.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://wojciechregula.blog/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://worthdoingbadly.com/feed.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.0ffset.net/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.3nailsinfosec.com/blog-feed.xml": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "404 Client Error: Not Found for url: https://www.3nailsinfosec.com/blog-feed.xml",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.accidentalrebel.com/feeds/all.atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.anshuman.ai/api/rss": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.antitree.com/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.aquasec.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.blackhillsinfosec.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.bleepingcomputer.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.cisa.gov/blog.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.cncf.io/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.da.vidbuchanan.co.uk/blog/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.darkreading.com/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.datadoghq.com/blog/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.evilsocket.net/atom.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.kandji.io/blog/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.labs.greynoise.io/grimoire/index.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.mdsec.co.uk/feed/": {
+  "fails": 1,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_error": "522 Server Error: <none> for url: https://www.mdsec.co.uk/feed/",
+  "last_fail": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.outflank.nl/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.praetorian.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.schneier.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.securityweek.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.sentinelone.com/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.skullsecurity.org/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.sonarsource.com/blog/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.sophos.com/en-us/blog/feed": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.sygnia.co/feed/": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ },
+ "https://www.wiz.io/feed/rss.xml": {
+  "fails": 0,
+  "first_seen": "2026-12-13T23:31:12.449070+00:00",
+  "last_ok": "2026-12-13T23:31:12.449070+00:00"
+ }
+}
