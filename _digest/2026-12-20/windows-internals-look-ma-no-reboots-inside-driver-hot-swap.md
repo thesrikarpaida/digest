@@ -7,6 +7,6 @@ author: "Connor McGarr’s Blog"
 must_know: false
 sources:
   - title: "Connor McGarr’s Blog"
-    url: "/driver-hot-swap/"
+    url: "https://connormcgarr.github.io/driver-hot-swap/"
 ---
 An examination of the Driver Hot-Swap feature in Windows, exploring how drivers can be updated without requiring a system reboot.
