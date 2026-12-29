@@ -58,7 +58,7 @@ import sys
 import threading
 import time
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urljoin
 
 import feedparser
 import requests
@@ -302,6 +302,7 @@ def collect_candidates(feeds, seen, lookback_hours, max_candidates, core_urls=No
     candidates = []
     for url, parsed in results:
         source = parsed.feed.get("title", url)
+        base = urljoin(url, parsed.feed.get("link", ""))
         is_core = url in core_urls
         is_pinned = url in pinned_urls
         for entry in parsed.entries:
@@ -314,7 +315,7 @@ def collect_candidates(feeds, seen, lookback_hours, max_candidates, core_urls=No
             candidates.append({
                 "id": eid,
                 "title": entry.get("title", "").strip(),
-                "link": entry.get("link", "").strip(),
+                "link": urljoin(base, entry.get("link", "").strip()),
                 "source": source,
                 "published": when.isoformat(),
                 "summary": clean_text(entry.get("summary", "")),
